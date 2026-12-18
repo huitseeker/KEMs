@@ -1,0 +1,1729 @@
+round,slot,variant,set,operation,iterations,elapsed_ns
+1,0,adapter,FIPS 203-512,keygen,150,679750
+1,0,adapter,FIPS 203-512,import,150,403875
+1,0,adapter,FIPS 203-512,encap,150,373750
+1,0,adapter,FIPS 203-512,decap,150,591042
+1,0,adapter,FIPS 203-512,polys,150,113459
+1,0,adapter,FIPS 203-512,samples,150,420042
+1,0,adapter,FIPS 203-768,keygen,100,777750
+1,0,adapter,FIPS 203-768,import,100,541583
+1,0,adapter,FIPS 203-768,encap,100,338875
+1,0,adapter,FIPS 203-768,decap,100,543333
+1,0,adapter,FIPS 203-768,polys,100,145584
+1,0,adapter,FIPS 203-768,samples,100,360000
+1,0,adapter,FIPS 203-1024,keygen,65,742416
+1,0,adapter,FIPS 203-1024,import,65,537875
+1,0,adapter,FIPS 203-1024,encap,65,261459
+1,0,adapter,FIPS 203-1024,decap,65,447375
+1,0,adapter,FIPS 203-1024,polys,65,156291
+1,0,adapter,FIPS 203-1024,samples,65,299583
+1,0,adapter,Eidos-512,keygen,150,1118000
+1,0,adapter,Eidos-512,import,150,729041
+1,0,adapter,Eidos-512,encap,150,530500
+1,0,adapter,Eidos-512,decap,150,951292
+1,0,adapter,Eidos-512,polys,150,117625
+1,0,adapter,Eidos-512,samples,150,623125
+1,0,adapter,Eidos-768,keygen,100,1270250
+1,0,adapter,Eidos-768,import,100,918042
+1,0,adapter,Eidos-768,encap,100,459917
+1,0,adapter,Eidos-768,decap,100,842458
+1,0,adapter,Eidos-768,polys,100,155584
+1,0,adapter,Eidos-768,samples,100,558000
+1,0,adapter,Eidos-1024,keygen,65,1271792
+1,0,adapter,Eidos-1024,import,65,978333
+1,0,adapter,Eidos-1024,encap,65,378042
+1,0,adapter,Eidos-1024,decap,65,729292
+1,0,adapter,Eidos-1024,polys,65,163750
+1,0,adapter,Eidos-1024,samples,65,458541
+1,1,registry,FIPS 203-512,keygen,150,662209
+1,1,registry,FIPS 203-512,import,150,403875
+1,1,registry,FIPS 203-512,encap,150,348250
+1,1,registry,FIPS 203-512,decap,150,564459
+1,1,registry,FIPS 203-512,polys,150,902416
+1,1,registry,FIPS 203-512,samples,150,747208
+1,1,registry,FIPS 203-768,keygen,100,779500
+1,1,registry,FIPS 203-768,import,100,526667
+1,1,registry,FIPS 203-768,encap,100,314542
+1,1,registry,FIPS 203-768,decap,100,523292
+1,1,registry,FIPS 203-768,polys,100,1211708
+1,1,registry,FIPS 203-768,samples,100,621292
+1,1,registry,FIPS 203-1024,keygen,65,735125
+1,1,registry,FIPS 203-1024,import,65,531167
+1,1,registry,FIPS 203-1024,encap,65,249916
+1,1,registry,FIPS 203-1024,decap,65,438125
+1,1,registry,FIPS 203-1024,polys,65,1332583
+1,1,registry,FIPS 203-1024,samples,65,519958
+1,1,registry,Eidos-512,keygen,150,2326167
+1,1,registry,Eidos-512,import,150,732500
+1,1,registry,Eidos-512,encap,150,1615291
+1,1,registry,Eidos-512,decap,150,2711166
+1,1,registry,Eidos-512,polys,150,499834
+1,1,registry,Eidos-512,samples,150,672292
+1,1,registry,Eidos-768,keygen,100,2399167
+1,1,registry,Eidos-768,import,100,943917
+1,1,registry,Eidos-768,encap,100,1460083
+1,1,registry,Eidos-768,decap,100,2449292
+1,1,registry,Eidos-768,polys,100,669250
+1,1,registry,Eidos-768,samples,100,566375
+1,1,registry,Eidos-1024,keygen,65,2279792
+1,1,registry,Eidos-1024,import,65,995083
+1,1,registry,Eidos-1024,encap,65,1243917
+1,1,registry,Eidos-1024,decap,65,2114750
+1,1,registry,Eidos-1024,polys,65,707375
+1,1,registry,Eidos-1024,samples,65,463042
+2,0,adapter,FIPS 203-512,keygen,150,670542
+2,0,adapter,FIPS 203-512,import,150,408042
+2,0,adapter,FIPS 203-512,encap,150,389709
+2,0,adapter,FIPS 203-512,decap,150,595459
+2,0,adapter,FIPS 203-512,polys,150,111541
+2,0,adapter,FIPS 203-512,samples,150,425750
+2,0,adapter,FIPS 203-768,keygen,100,770042
+2,0,adapter,FIPS 203-768,import,100,533750
+2,0,adapter,FIPS 203-768,encap,100,327333
+2,0,adapter,FIPS 203-768,decap,100,545166
+2,0,adapter,FIPS 203-768,polys,100,146708
+2,0,adapter,FIPS 203-768,samples,100,358917
+2,0,adapter,FIPS 203-1024,keygen,65,727625
+2,0,adapter,FIPS 203-1024,import,65,533584
+2,0,adapter,FIPS 203-1024,encap,65,257666
+2,0,adapter,FIPS 203-1024,decap,65,452625
+2,0,adapter,FIPS 203-1024,polys,65,153292
+2,0,adapter,FIPS 203-1024,samples,65,295250
+2,0,adapter,Eidos-512,keygen,150,1114542
+2,0,adapter,Eidos-512,import,150,713166
+2,0,adapter,Eidos-512,encap,150,530083
+2,0,adapter,Eidos-512,decap,150,936250
+2,0,adapter,Eidos-512,polys,150,119417
+2,0,adapter,Eidos-512,samples,150,619917
+2,0,adapter,Eidos-768,keygen,100,1256292
+2,0,adapter,Eidos-768,import,100,909458
+2,0,adapter,Eidos-768,encap,100,461500
+2,0,adapter,Eidos-768,decap,100,837375
+2,0,adapter,Eidos-768,polys,100,153125
+2,0,adapter,Eidos-768,samples,100,562584
+2,0,adapter,Eidos-1024,keygen,65,1265833
+2,0,adapter,Eidos-1024,import,65,979750
+2,0,adapter,Eidos-1024,encap,65,378500
+2,0,adapter,Eidos-1024,decap,65,724292
+2,0,adapter,Eidos-1024,polys,65,169375
+2,0,adapter,Eidos-1024,samples,65,463666
+2,1,registry,FIPS 203-512,keygen,150,666417
+2,1,registry,FIPS 203-512,import,150,407167
+2,1,registry,FIPS 203-512,encap,150,353625
+2,1,registry,FIPS 203-512,decap,150,565542
+2,1,registry,FIPS 203-512,polys,150,882250
+2,1,registry,FIPS 203-512,samples,150,741834
+2,1,registry,FIPS 203-768,keygen,100,768167
+2,1,registry,FIPS 203-768,import,100,529000
+2,1,registry,FIPS 203-768,encap,100,309875
+2,1,registry,FIPS 203-768,decap,100,520875
+2,1,registry,FIPS 203-768,polys,100,1185541
+2,1,registry,FIPS 203-768,samples,100,615416
+2,1,registry,FIPS 203-1024,keygen,65,728208
+2,1,registry,FIPS 203-1024,import,65,524667
+2,1,registry,FIPS 203-1024,encap,65,254375
+2,1,registry,FIPS 203-1024,decap,65,430292
+2,1,registry,FIPS 203-1024,polys,65,1305292
+2,1,registry,FIPS 203-1024,samples,65,516208
+2,1,registry,Eidos-512,keygen,150,2321459
+2,1,registry,Eidos-512,import,150,740708
+2,1,registry,Eidos-512,encap,150,1585458
+2,1,registry,Eidos-512,decap,150,2705542
+2,1,registry,Eidos-512,polys,150,487166
+2,1,registry,Eidos-512,samples,150,674959
+2,1,registry,Eidos-768,keygen,100,2403833
+2,1,registry,Eidos-768,import,100,937875
+2,1,registry,Eidos-768,encap,100,1463292
+2,1,registry,Eidos-768,decap,100,2459958
+2,1,registry,Eidos-768,polys,100,637708
+2,1,registry,Eidos-768,samples,100,554791
+2,1,registry,Eidos-1024,keygen,65,2284709
+2,1,registry,Eidos-1024,import,65,1006667
+2,1,registry,Eidos-1024,encap,65,1239625
+2,1,registry,Eidos-1024,decap,65,2104167
+2,1,registry,Eidos-1024,polys,65,684375
+2,1,registry,Eidos-1024,samples,65,468125
+3,0,registry,FIPS 203-512,keygen,150,676458
+3,0,registry,FIPS 203-512,import,150,404459
+3,0,registry,FIPS 203-512,encap,150,369250
+3,0,registry,FIPS 203-512,decap,150,575750
+3,0,registry,FIPS 203-512,polys,150,889542
+3,0,registry,FIPS 203-512,samples,150,744833
+3,0,registry,FIPS 203-768,keygen,100,778541
+3,0,registry,FIPS 203-768,import,100,560500
+3,0,registry,FIPS 203-768,encap,100,317750
+3,0,registry,FIPS 203-768,decap,100,531417
+3,0,registry,FIPS 203-768,polys,100,1187042
+3,0,registry,FIPS 203-768,samples,100,617542
+3,0,registry,FIPS 203-1024,keygen,65,732375
+3,0,registry,FIPS 203-1024,import,65,529292
+3,0,registry,FIPS 203-1024,encap,65,246125
+3,0,registry,FIPS 203-1024,decap,65,440000
+3,0,registry,FIPS 203-1024,polys,65,1302666
+3,0,registry,FIPS 203-1024,samples,65,511834
+3,0,registry,Eidos-512,keygen,150,2320792
+3,0,registry,Eidos-512,import,150,746583
+3,0,registry,Eidos-512,encap,150,1587834
+3,0,registry,Eidos-512,decap,150,2674292
+3,0,registry,Eidos-512,polys,150,480792
+3,0,registry,Eidos-512,samples,150,708000
+3,0,registry,Eidos-768,keygen,100,2432500
+3,0,registry,Eidos-768,import,100,960084
+3,0,registry,Eidos-768,encap,100,1482833
+3,0,registry,Eidos-768,decap,100,2458541
+3,0,registry,Eidos-768,polys,100,647416
+3,0,registry,Eidos-768,samples,100,561625
+3,0,registry,Eidos-1024,keygen,65,2265167
+3,0,registry,Eidos-1024,import,65,989750
+3,0,registry,Eidos-1024,encap,65,1245875
+3,0,registry,Eidos-1024,decap,65,2098458
+3,0,registry,Eidos-1024,polys,65,700417
+3,0,registry,Eidos-1024,samples,65,459333
+3,1,adapter,FIPS 203-512,keygen,150,677791
+3,1,adapter,FIPS 203-512,import,150,402750
+3,1,adapter,FIPS 203-512,encap,150,374209
+3,1,adapter,FIPS 203-512,decap,150,589916
+3,1,adapter,FIPS 203-512,polys,150,114583
+3,1,adapter,FIPS 203-512,samples,150,432542
+3,1,adapter,FIPS 203-768,keygen,100,781459
+3,1,adapter,FIPS 203-768,import,100,544958
+3,1,adapter,FIPS 203-768,encap,100,327625
+3,1,adapter,FIPS 203-768,decap,100,551334
+3,1,adapter,FIPS 203-768,polys,100,142250
+3,1,adapter,FIPS 203-768,samples,100,356959
+3,1,adapter,FIPS 203-1024,keygen,65,750958
+3,1,adapter,FIPS 203-1024,import,65,544834
+3,1,adapter,FIPS 203-1024,encap,65,259875
+3,1,adapter,FIPS 203-1024,decap,65,455000
+3,1,adapter,FIPS 203-1024,polys,65,157000
+3,1,adapter,FIPS 203-1024,samples,65,296875
+3,1,adapter,Eidos-512,keygen,150,1127083
+3,1,adapter,Eidos-512,import,150,732917
+3,1,adapter,Eidos-512,encap,150,536000
+3,1,adapter,Eidos-512,decap,150,947416
+3,1,adapter,Eidos-512,polys,150,117875
+3,1,adapter,Eidos-512,samples,150,629500
+3,1,adapter,Eidos-768,keygen,100,1279459
+3,1,adapter,Eidos-768,import,100,928708
+3,1,adapter,Eidos-768,encap,100,482375
+3,1,adapter,Eidos-768,decap,100,844417
+3,1,adapter,Eidos-768,polys,100,152917
+3,1,adapter,Eidos-768,samples,100,560875
+3,1,adapter,Eidos-1024,keygen,65,1271333
+3,1,adapter,Eidos-1024,import,65,968041
+3,1,adapter,Eidos-1024,encap,65,378625
+3,1,adapter,Eidos-1024,decap,65,724958
+3,1,adapter,Eidos-1024,polys,65,165541
+3,1,adapter,Eidos-1024,samples,65,464917
+4,0,registry,FIPS 203-512,keygen,150,678791
+4,0,registry,FIPS 203-512,import,150,409541
+4,0,registry,FIPS 203-512,encap,150,344209
+4,0,registry,FIPS 203-512,decap,150,573125
+4,0,registry,FIPS 203-512,polys,150,884833
+4,0,registry,FIPS 203-512,samples,150,740875
+4,0,registry,FIPS 203-768,keygen,100,779625
+4,0,registry,FIPS 203-768,import,100,542875
+4,0,registry,FIPS 203-768,encap,100,317792
+4,0,registry,FIPS 203-768,decap,100,533625
+4,0,registry,FIPS 203-768,polys,100,1195125
+4,0,registry,FIPS 203-768,samples,100,624375
+4,0,registry,FIPS 203-1024,keygen,65,738667
+4,0,registry,FIPS 203-1024,import,65,525500
+4,0,registry,FIPS 203-1024,encap,65,260917
+4,0,registry,FIPS 203-1024,decap,65,432125
+4,0,registry,FIPS 203-1024,polys,65,1331667
+4,0,registry,FIPS 203-1024,samples,65,513042
+4,0,registry,Eidos-512,keygen,150,2326042
+4,0,registry,Eidos-512,import,150,748292
+4,0,registry,Eidos-512,encap,150,1621750
+4,0,registry,Eidos-512,decap,150,2714542
+4,0,registry,Eidos-512,polys,150,481125
+4,0,registry,Eidos-512,samples,150,674542
+4,0,registry,Eidos-768,keygen,100,2417875
+4,0,registry,Eidos-768,import,100,938875
+4,0,registry,Eidos-768,encap,100,1467583
+4,0,registry,Eidos-768,decap,100,2490417
+4,0,registry,Eidos-768,polys,100,644208
+4,0,registry,Eidos-768,samples,100,568958
+4,0,registry,Eidos-1024,keygen,65,2302625
+4,0,registry,Eidos-1024,import,65,1004541
+4,0,registry,Eidos-1024,encap,65,1252500
+4,0,registry,Eidos-1024,decap,65,2120625
+4,0,registry,Eidos-1024,polys,65,698958
+4,0,registry,Eidos-1024,samples,65,459667
+4,1,adapter,FIPS 203-512,keygen,150,690458
+4,1,adapter,FIPS 203-512,import,150,406959
+4,1,adapter,FIPS 203-512,encap,150,380708
+4,1,adapter,FIPS 203-512,decap,150,595375
+4,1,adapter,FIPS 203-512,polys,150,109959
+4,1,adapter,FIPS 203-512,samples,150,433875
+4,1,adapter,FIPS 203-768,keygen,100,784917
+4,1,adapter,FIPS 203-768,import,100,529458
+4,1,adapter,FIPS 203-768,encap,100,341750
+4,1,adapter,FIPS 203-768,decap,100,544500
+4,1,adapter,FIPS 203-768,polys,100,145750
+4,1,adapter,FIPS 203-768,samples,100,380500
+4,1,adapter,FIPS 203-1024,keygen,65,738584
+4,1,adapter,FIPS 203-1024,import,65,526833
+4,1,adapter,FIPS 203-1024,encap,65,271584
+4,1,adapter,FIPS 203-1024,decap,65,444625
+4,1,adapter,FIPS 203-1024,polys,65,156875
+4,1,adapter,FIPS 203-1024,samples,65,304583
+4,1,adapter,Eidos-512,keygen,150,1115958
+4,1,adapter,Eidos-512,import,150,742500
+4,1,adapter,Eidos-512,encap,150,519833
+4,1,adapter,Eidos-512,decap,150,957583
+4,1,adapter,Eidos-512,polys,150,124250
+4,1,adapter,Eidos-512,samples,150,626583
+4,1,adapter,Eidos-768,keygen,100,1276542
+4,1,adapter,Eidos-768,import,100,923250
+4,1,adapter,Eidos-768,encap,100,457333
+4,1,adapter,Eidos-768,decap,100,842458
+4,1,adapter,Eidos-768,polys,100,154458
+4,1,adapter,Eidos-768,samples,100,566875
+4,1,adapter,Eidos-1024,keygen,65,1276667
+4,1,adapter,Eidos-1024,import,65,972042
+4,1,adapter,Eidos-1024,encap,65,373125
+4,1,adapter,Eidos-1024,decap,65,741792
+4,1,adapter,Eidos-1024,polys,65,164334
+4,1,adapter,Eidos-1024,samples,65,468583
+5,0,adapter,FIPS 203-512,keygen,150,695209
+5,0,adapter,FIPS 203-512,import,150,409875
+5,0,adapter,FIPS 203-512,encap,150,377666
+5,0,adapter,FIPS 203-512,decap,150,605875
+5,0,adapter,FIPS 203-512,polys,150,112875
+5,0,adapter,FIPS 203-512,samples,150,422750
+5,0,adapter,FIPS 203-768,keygen,100,776584
+5,0,adapter,FIPS 203-768,import,100,543959
+5,0,adapter,FIPS 203-768,encap,100,331292
+5,0,adapter,FIPS 203-768,decap,100,555750
+5,0,adapter,FIPS 203-768,polys,100,144375
+5,0,adapter,FIPS 203-768,samples,100,356875
+5,0,adapter,FIPS 203-1024,keygen,65,740500
+5,0,adapter,FIPS 203-1024,import,65,541625
+5,0,adapter,FIPS 203-1024,encap,65,261292
+5,0,adapter,FIPS 203-1024,decap,65,458000
+5,0,adapter,FIPS 203-1024,polys,65,152750
+5,0,adapter,FIPS 203-1024,samples,65,301208
+5,0,adapter,Eidos-512,keygen,150,1134750
+5,0,adapter,Eidos-512,import,150,720541
+5,0,adapter,Eidos-512,encap,150,546917
+5,0,adapter,Eidos-512,decap,150,953334
+5,0,adapter,Eidos-512,polys,150,117583
+5,0,adapter,Eidos-512,samples,150,621834
+5,0,adapter,Eidos-768,keygen,100,1272500
+5,0,adapter,Eidos-768,import,100,927666
+5,0,adapter,Eidos-768,encap,100,454625
+5,0,adapter,Eidos-768,decap,100,836625
+5,0,adapter,Eidos-768,polys,100,156500
+5,0,adapter,Eidos-768,samples,100,565500
+5,0,adapter,Eidos-1024,keygen,65,1309333
+5,0,adapter,Eidos-1024,import,65,973042
+5,0,adapter,Eidos-1024,encap,65,386042
+5,0,adapter,Eidos-1024,decap,65,748959
+5,0,adapter,Eidos-1024,polys,65,167625
+5,0,adapter,Eidos-1024,samples,65,468708
+5,1,registry,FIPS 203-512,keygen,150,707958
+5,1,registry,FIPS 203-512,import,150,408083
+5,1,registry,FIPS 203-512,encap,150,351625
+5,1,registry,FIPS 203-512,decap,150,593125
+5,1,registry,FIPS 203-512,polys,150,907708
+5,1,registry,FIPS 203-512,samples,150,766833
+5,1,registry,FIPS 203-768,keygen,100,833166
+5,1,registry,FIPS 203-768,import,100,531333
+5,1,registry,FIPS 203-768,encap,100,315667
+5,1,registry,FIPS 203-768,decap,100,522417
+5,1,registry,FIPS 203-768,polys,100,1214625
+5,1,registry,FIPS 203-768,samples,100,628167
+5,1,registry,FIPS 203-1024,keygen,65,754459
+5,1,registry,FIPS 203-1024,import,65,558459
+5,1,registry,FIPS 203-1024,encap,65,259875
+5,1,registry,FIPS 203-1024,decap,65,456166
+5,1,registry,FIPS 203-1024,polys,65,1357875
+5,1,registry,FIPS 203-1024,samples,65,550375
+5,1,registry,Eidos-512,keygen,150,2401917
+5,1,registry,Eidos-512,import,150,760125
+5,1,registry,Eidos-512,encap,150,1678459
+5,1,registry,Eidos-512,decap,150,2783708
+5,1,registry,Eidos-512,polys,150,499375
+5,1,registry,Eidos-512,samples,150,672750
+5,1,registry,Eidos-768,keygen,100,2477250
+5,1,registry,Eidos-768,import,100,952209
+5,1,registry,Eidos-768,encap,100,1519084
+5,1,registry,Eidos-768,decap,100,2538458
+5,1,registry,Eidos-768,polys,100,666167
+5,1,registry,Eidos-768,samples,100,563750
+5,1,registry,Eidos-1024,keygen,65,2389875
+5,1,registry,Eidos-1024,import,65,1001125
+5,1,registry,Eidos-1024,encap,65,1257583
+5,1,registry,Eidos-1024,decap,65,2137542
+5,1,registry,Eidos-1024,polys,65,713708
+5,1,registry,Eidos-1024,samples,65,509667
+6,0,registry,FIPS 203-512,keygen,150,694833
+6,0,registry,FIPS 203-512,import,150,406333
+6,0,registry,FIPS 203-512,encap,150,353417
+6,0,registry,FIPS 203-512,decap,150,599917
+6,0,registry,FIPS 203-512,polys,150,894125
+6,0,registry,FIPS 203-512,samples,150,758792
+6,0,registry,FIPS 203-768,keygen,100,778792
+6,0,registry,FIPS 203-768,import,100,536625
+6,0,registry,FIPS 203-768,encap,100,315875
+6,0,registry,FIPS 203-768,decap,100,537958
+6,0,registry,FIPS 203-768,polys,100,1243250
+6,0,registry,FIPS 203-768,samples,100,618292
+6,0,registry,FIPS 203-1024,keygen,65,740291
+6,0,registry,FIPS 203-1024,import,65,549958
+6,0,registry,FIPS 203-1024,encap,65,252041
+6,0,registry,FIPS 203-1024,decap,65,461958
+6,0,registry,FIPS 203-1024,polys,65,1356875
+6,0,registry,FIPS 203-1024,samples,65,542625
+6,0,registry,Eidos-512,keygen,150,2427166
+6,0,registry,Eidos-512,import,150,770667
+6,0,registry,Eidos-512,encap,150,1630167
+6,0,registry,Eidos-512,decap,150,2726542
+6,0,registry,Eidos-512,polys,150,474208
+6,0,registry,Eidos-512,samples,150,652417
+6,0,registry,Eidos-768,keygen,100,2332458
+6,0,registry,Eidos-768,import,100,955834
+6,0,registry,Eidos-768,encap,100,1463375
+6,0,registry,Eidos-768,decap,100,2452333
+6,0,registry,Eidos-768,polys,100,637500
+6,0,registry,Eidos-768,samples,100,555417
+6,0,registry,Eidos-1024,keygen,65,2267041
+6,0,registry,Eidos-1024,import,65,993417
+6,0,registry,Eidos-1024,encap,65,1237584
+6,0,registry,Eidos-1024,decap,65,2084250
+6,0,registry,Eidos-1024,polys,65,688375
+6,0,registry,Eidos-1024,samples,65,460292
+6,1,adapter,FIPS 203-512,keygen,150,681625
+6,1,adapter,FIPS 203-512,import,150,404291
+6,1,adapter,FIPS 203-512,encap,150,369584
+6,1,adapter,FIPS 203-512,decap,150,608542
+6,1,adapter,FIPS 203-512,polys,150,111208
+6,1,adapter,FIPS 203-512,samples,150,426667
+6,1,adapter,FIPS 203-768,keygen,100,782583
+6,1,adapter,FIPS 203-768,import,100,539667
+6,1,adapter,FIPS 203-768,encap,100,330208
+6,1,adapter,FIPS 203-768,decap,100,552167
+6,1,adapter,FIPS 203-768,polys,100,145333
+6,1,adapter,FIPS 203-768,samples,100,356250
+6,1,adapter,FIPS 203-1024,keygen,65,746791
+6,1,adapter,FIPS 203-1024,import,65,537542
+6,1,adapter,FIPS 203-1024,encap,65,261666
+6,1,adapter,FIPS 203-1024,decap,65,457083
+6,1,adapter,FIPS 203-1024,polys,65,153208
+6,1,adapter,FIPS 203-1024,samples,65,301750
+6,1,adapter,Eidos-512,keygen,150,1127333
+6,1,adapter,Eidos-512,import,150,717417
+6,1,adapter,Eidos-512,encap,150,530708
+6,1,adapter,Eidos-512,decap,150,959000
+6,1,adapter,Eidos-512,polys,150,117667
+6,1,adapter,Eidos-512,samples,150,599959
+6,1,adapter,Eidos-768,keygen,100,1230208
+6,1,adapter,Eidos-768,import,100,886459
+6,1,adapter,Eidos-768,encap,100,443167
+6,1,adapter,Eidos-768,decap,100,812541
+6,1,adapter,Eidos-768,polys,100,150417
+6,1,adapter,Eidos-768,samples,100,541959
+6,1,adapter,Eidos-1024,keygen,65,1235584
+6,1,adapter,Eidos-1024,import,65,986292
+6,1,adapter,Eidos-1024,encap,65,373791
+6,1,adapter,Eidos-1024,decap,65,723750
+6,1,adapter,Eidos-1024,polys,65,162209
+6,1,adapter,Eidos-1024,samples,65,469708
+7,0,adapter,FIPS 203-512,keygen,150,676084
+7,0,adapter,FIPS 203-512,import,150,422500
+7,0,adapter,FIPS 203-512,encap,150,394042
+7,0,adapter,FIPS 203-512,decap,150,600167
+7,0,adapter,FIPS 203-512,polys,150,117209
+7,0,adapter,FIPS 203-512,samples,150,426666
+7,0,adapter,FIPS 203-768,keygen,100,771417
+7,0,adapter,FIPS 203-768,import,100,533125
+7,0,adapter,FIPS 203-768,encap,100,327917
+7,0,adapter,FIPS 203-768,decap,100,547583
+7,0,adapter,FIPS 203-768,polys,100,143125
+7,0,adapter,FIPS 203-768,samples,100,354459
+7,0,adapter,FIPS 203-1024,keygen,65,734000
+7,0,adapter,FIPS 203-1024,import,65,538542
+7,0,adapter,FIPS 203-1024,encap,65,257584
+7,0,adapter,FIPS 203-1024,decap,65,446125
+7,0,adapter,FIPS 203-1024,polys,65,152959
+7,0,adapter,FIPS 203-1024,samples,65,314667
+7,0,adapter,Eidos-512,keygen,150,1117625
+7,0,adapter,Eidos-512,import,150,713333
+7,0,adapter,Eidos-512,encap,150,540583
+7,0,adapter,Eidos-512,decap,150,955417
+7,0,adapter,Eidos-512,polys,150,119375
+7,0,adapter,Eidos-512,samples,150,645375
+7,0,adapter,Eidos-768,keygen,100,1285166
+7,0,adapter,Eidos-768,import,100,921792
+7,0,adapter,Eidos-768,encap,100,456750
+7,0,adapter,Eidos-768,decap,100,835459
+7,0,adapter,Eidos-768,polys,100,164667
+7,0,adapter,Eidos-768,samples,100,558000
+7,0,adapter,Eidos-1024,keygen,65,1301333
+7,0,adapter,Eidos-1024,import,65,969334
+7,0,adapter,Eidos-1024,encap,65,378667
+7,0,adapter,Eidos-1024,decap,65,742250
+7,0,adapter,Eidos-1024,polys,65,161667
+7,0,adapter,Eidos-1024,samples,65,480750
+7,1,registry,FIPS 203-512,keygen,150,666708
+7,1,registry,FIPS 203-512,import,150,410333
+7,1,registry,FIPS 203-512,encap,150,350500
+7,1,registry,FIPS 203-512,decap,150,569291
+7,1,registry,FIPS 203-512,polys,150,881750
+7,1,registry,FIPS 203-512,samples,150,741375
+7,1,registry,FIPS 203-768,keygen,100,788500
+7,1,registry,FIPS 203-768,import,100,535125
+7,1,registry,FIPS 203-768,encap,100,313417
+7,1,registry,FIPS 203-768,decap,100,534584
+7,1,registry,FIPS 203-768,polys,100,1215583
+7,1,registry,FIPS 203-768,samples,100,635250
+7,1,registry,FIPS 203-1024,keygen,65,734209
+7,1,registry,FIPS 203-1024,import,65,527708
+7,1,registry,FIPS 203-1024,encap,65,244125
+7,1,registry,FIPS 203-1024,decap,65,443417
+7,1,registry,FIPS 203-1024,polys,65,1316833
+7,1,registry,FIPS 203-1024,samples,65,534417
+7,1,registry,Eidos-512,keygen,150,2329209
+7,1,registry,Eidos-512,import,150,749459
+7,1,registry,Eidos-512,encap,150,1603916
+7,1,registry,Eidos-512,decap,150,2693417
+7,1,registry,Eidos-512,polys,150,478542
+7,1,registry,Eidos-512,samples,150,679125
+7,1,registry,Eidos-768,keygen,100,2433459
+7,1,registry,Eidos-768,import,100,943500
+7,1,registry,Eidos-768,encap,100,1460292
+7,1,registry,Eidos-768,decap,100,2473166
+7,1,registry,Eidos-768,polys,100,646916
+7,1,registry,Eidos-768,samples,100,554834
+7,1,registry,Eidos-1024,keygen,65,2299291
+7,1,registry,Eidos-1024,import,65,1001917
+7,1,registry,Eidos-1024,encap,65,1260333
+7,1,registry,Eidos-1024,decap,65,2123417
+7,1,registry,Eidos-1024,polys,65,701375
+7,1,registry,Eidos-1024,samples,65,469041
+8,0,adapter,FIPS 203-512,keygen,150,685334
+8,0,adapter,FIPS 203-512,import,150,423458
+8,0,adapter,FIPS 203-512,encap,150,372917
+8,0,adapter,FIPS 203-512,decap,150,609292
+8,0,adapter,FIPS 203-512,polys,150,110000
+8,0,adapter,FIPS 203-512,samples,150,423250
+8,0,adapter,FIPS 203-768,keygen,100,790083
+8,0,adapter,FIPS 203-768,import,100,529375
+8,0,adapter,FIPS 203-768,encap,100,333375
+8,0,adapter,FIPS 203-768,decap,100,542666
+8,0,adapter,FIPS 203-768,polys,100,147875
+8,0,adapter,FIPS 203-768,samples,100,361166
+8,0,adapter,FIPS 203-1024,keygen,65,730334
+8,0,adapter,FIPS 203-1024,import,65,549375
+8,0,adapter,FIPS 203-1024,encap,65,262375
+8,0,adapter,FIPS 203-1024,decap,65,459542
+8,0,adapter,FIPS 203-1024,polys,65,156000
+8,0,adapter,FIPS 203-1024,samples,65,295083
+8,0,adapter,Eidos-512,keygen,150,1160125
+8,0,adapter,Eidos-512,import,150,726791
+8,0,adapter,Eidos-512,encap,150,526875
+8,0,adapter,Eidos-512,decap,150,955625
+8,0,adapter,Eidos-512,polys,150,115625
+8,0,adapter,Eidos-512,samples,150,626625
+8,0,adapter,Eidos-768,keygen,100,1275125
+8,0,adapter,Eidos-768,import,100,925708
+8,0,adapter,Eidos-768,encap,100,455458
+8,0,adapter,Eidos-768,decap,100,842458
+8,0,adapter,Eidos-768,polys,100,156625
+8,0,adapter,Eidos-768,samples,100,566625
+8,0,adapter,Eidos-1024,keygen,65,1284625
+8,0,adapter,Eidos-1024,import,65,979459
+8,0,adapter,Eidos-1024,encap,65,377208
+8,0,adapter,Eidos-1024,decap,65,735500
+8,0,adapter,Eidos-1024,polys,65,166583
+8,0,adapter,Eidos-1024,samples,65,470459
+8,1,registry,FIPS 203-512,keygen,150,668708
+8,1,registry,FIPS 203-512,import,150,412000
+8,1,registry,FIPS 203-512,encap,150,348541
+8,1,registry,FIPS 203-512,decap,150,567875
+8,1,registry,FIPS 203-512,polys,150,890708
+8,1,registry,FIPS 203-512,samples,150,749666
+8,1,registry,FIPS 203-768,keygen,100,764792
+8,1,registry,FIPS 203-768,import,100,535291
+8,1,registry,FIPS 203-768,encap,100,319542
+8,1,registry,FIPS 203-768,decap,100,550375
+8,1,registry,FIPS 203-768,polys,100,1270375
+8,1,registry,FIPS 203-768,samples,100,621250
+8,1,registry,FIPS 203-1024,keygen,65,737583
+8,1,registry,FIPS 203-1024,import,65,535083
+8,1,registry,FIPS 203-1024,encap,65,245292
+8,1,registry,FIPS 203-1024,decap,65,436167
+8,1,registry,FIPS 203-1024,polys,65,1316916
+8,1,registry,FIPS 203-1024,samples,65,547792
+8,1,registry,Eidos-512,keygen,150,2317209
+8,1,registry,Eidos-512,import,150,736542
+8,1,registry,Eidos-512,encap,150,1625250
+8,1,registry,Eidos-512,decap,150,2713208
+8,1,registry,Eidos-512,polys,150,488708
+8,1,registry,Eidos-512,samples,150,676125
+8,1,registry,Eidos-768,keygen,100,2420167
+8,1,registry,Eidos-768,import,100,949458
+8,1,registry,Eidos-768,encap,100,1461542
+8,1,registry,Eidos-768,decap,100,2455917
+8,1,registry,Eidos-768,polys,100,657583
+8,1,registry,Eidos-768,samples,100,564084
+8,1,registry,Eidos-1024,keygen,65,2284625
+8,1,registry,Eidos-1024,import,65,1003375
+8,1,registry,Eidos-1024,encap,65,1249250
+8,1,registry,Eidos-1024,decap,65,2123250
+8,1,registry,Eidos-1024,polys,65,708958
+8,1,registry,Eidos-1024,samples,65,471708
+9,0,adapter,FIPS 203-512,keygen,150,678250
+9,0,adapter,FIPS 203-512,import,150,418959
+9,0,adapter,FIPS 203-512,encap,150,371417
+9,0,adapter,FIPS 203-512,decap,150,599625
+9,0,adapter,FIPS 203-512,polys,150,110250
+9,0,adapter,FIPS 203-512,samples,150,424125
+9,0,adapter,FIPS 203-768,keygen,100,774709
+9,0,adapter,FIPS 203-768,import,100,546375
+9,0,adapter,FIPS 203-768,encap,100,330500
+9,0,adapter,FIPS 203-768,decap,100,552500
+9,0,adapter,FIPS 203-768,polys,100,145250
+9,0,adapter,FIPS 203-768,samples,100,363542
+9,0,adapter,FIPS 203-1024,keygen,65,749000
+9,0,adapter,FIPS 203-1024,import,65,543875
+9,0,adapter,FIPS 203-1024,encap,65,266708
+9,0,adapter,FIPS 203-1024,decap,65,450125
+9,0,adapter,FIPS 203-1024,polys,65,163583
+9,0,adapter,FIPS 203-1024,samples,65,300750
+9,0,adapter,Eidos-512,keygen,150,1128250
+9,0,adapter,Eidos-512,import,150,733416
+9,0,adapter,Eidos-512,encap,150,532041
+9,0,adapter,Eidos-512,decap,150,951125
+9,0,adapter,Eidos-512,polys,150,117416
+9,0,adapter,Eidos-512,samples,150,617375
+9,0,adapter,Eidos-768,keygen,100,1338666
+9,0,adapter,Eidos-768,import,100,927708
+9,0,adapter,Eidos-768,encap,100,453875
+9,0,adapter,Eidos-768,decap,100,849500
+9,0,adapter,Eidos-768,polys,100,153667
+9,0,adapter,Eidos-768,samples,100,571875
+9,0,adapter,Eidos-1024,keygen,65,1280833
+9,0,adapter,Eidos-1024,import,65,988667
+9,0,adapter,Eidos-1024,encap,65,376708
+9,0,adapter,Eidos-1024,decap,65,737042
+9,0,adapter,Eidos-1024,polys,65,165292
+9,0,adapter,Eidos-1024,samples,65,474417
+9,1,registry,FIPS 203-512,keygen,150,665209
+9,1,registry,FIPS 203-512,import,150,411125
+9,1,registry,FIPS 203-512,encap,150,351084
+9,1,registry,FIPS 203-512,decap,150,567125
+9,1,registry,FIPS 203-512,polys,150,892875
+9,1,registry,FIPS 203-512,samples,150,758125
+9,1,registry,FIPS 203-768,keygen,100,775041
+9,1,registry,FIPS 203-768,import,100,526375
+9,1,registry,FIPS 203-768,encap,100,318750
+9,1,registry,FIPS 203-768,decap,100,521083
+9,1,registry,FIPS 203-768,polys,100,1206416
+9,1,registry,FIPS 203-768,samples,100,617542
+9,1,registry,FIPS 203-1024,keygen,65,740791
+9,1,registry,FIPS 203-1024,import,65,538292
+9,1,registry,FIPS 203-1024,encap,65,249375
+9,1,registry,FIPS 203-1024,decap,65,447000
+9,1,registry,FIPS 203-1024,polys,65,1317166
+9,1,registry,FIPS 203-1024,samples,65,525375
+9,1,registry,Eidos-512,keygen,150,2299958
+9,1,registry,Eidos-512,import,150,733083
+9,1,registry,Eidos-512,encap,150,1618250
+9,1,registry,Eidos-512,decap,150,2713375
+9,1,registry,Eidos-512,polys,150,496542
+9,1,registry,Eidos-512,samples,150,681500
+9,1,registry,Eidos-768,keygen,100,2413583
+9,1,registry,Eidos-768,import,100,946791
+9,1,registry,Eidos-768,encap,100,1466500
+9,1,registry,Eidos-768,decap,100,2454209
+9,1,registry,Eidos-768,polys,100,646000
+9,1,registry,Eidos-768,samples,100,573959
+9,1,registry,Eidos-1024,keygen,65,2312292
+9,1,registry,Eidos-1024,import,65,1006209
+9,1,registry,Eidos-1024,encap,65,1239166
+9,1,registry,Eidos-1024,decap,65,2122291
+9,1,registry,Eidos-1024,polys,65,701083
+9,1,registry,Eidos-1024,samples,65,464459
+10,0,registry,FIPS 203-512,keygen,150,676875
+10,0,registry,FIPS 203-512,import,150,414000
+10,0,registry,FIPS 203-512,encap,150,343125
+10,0,registry,FIPS 203-512,decap,150,574667
+10,0,registry,FIPS 203-512,polys,150,896208
+10,0,registry,FIPS 203-512,samples,150,739583
+10,0,registry,FIPS 203-768,keygen,100,771959
+10,0,registry,FIPS 203-768,import,100,533125
+10,0,registry,FIPS 203-768,encap,100,312708
+10,0,registry,FIPS 203-768,decap,100,527875
+10,0,registry,FIPS 203-768,polys,100,1230667
+10,0,registry,FIPS 203-768,samples,100,632583
+10,0,registry,FIPS 203-1024,keygen,65,726792
+10,0,registry,FIPS 203-1024,import,65,539584
+10,0,registry,FIPS 203-1024,encap,65,258500
+10,0,registry,FIPS 203-1024,decap,65,431209
+10,0,registry,FIPS 203-1024,polys,65,1332792
+10,0,registry,FIPS 203-1024,samples,65,512250
+10,0,registry,Eidos-512,keygen,150,2337458
+10,0,registry,Eidos-512,import,150,736167
+10,0,registry,Eidos-512,encap,150,1604917
+10,0,registry,Eidos-512,decap,150,2678000
+10,0,registry,Eidos-512,polys,150,484792
+10,0,registry,Eidos-512,samples,150,670417
+10,0,registry,Eidos-768,keygen,100,2416083
+10,0,registry,Eidos-768,import,100,937000
+10,0,registry,Eidos-768,encap,100,1478542
+10,0,registry,Eidos-768,decap,100,2458000
+10,0,registry,Eidos-768,polys,100,653125
+10,0,registry,Eidos-768,samples,100,553958
+10,0,registry,Eidos-1024,keygen,65,2295125
+10,0,registry,Eidos-1024,import,65,1016166
+10,0,registry,Eidos-1024,encap,65,1249375
+10,0,registry,Eidos-1024,decap,65,2135333
+10,0,registry,Eidos-1024,polys,65,702583
+10,0,registry,Eidos-1024,samples,65,464583
+10,1,adapter,FIPS 203-512,keygen,150,699458
+10,1,adapter,FIPS 203-512,import,150,414875
+10,1,adapter,FIPS 203-512,encap,150,381917
+10,1,adapter,FIPS 203-512,decap,150,611291
+10,1,adapter,FIPS 203-512,polys,150,111750
+10,1,adapter,FIPS 203-512,samples,150,446334
+10,1,adapter,FIPS 203-768,keygen,100,783875
+10,1,adapter,FIPS 203-768,import,100,538625
+10,1,adapter,FIPS 203-768,encap,100,332000
+10,1,adapter,FIPS 203-768,decap,100,558667
+10,1,adapter,FIPS 203-768,polys,100,144625
+10,1,adapter,FIPS 203-768,samples,100,357084
+10,1,adapter,FIPS 203-1024,keygen,65,751375
+10,1,adapter,FIPS 203-1024,import,65,541167
+10,1,adapter,FIPS 203-1024,encap,65,260166
+10,1,adapter,FIPS 203-1024,decap,65,435917
+10,1,adapter,FIPS 203-1024,polys,65,162250
+10,1,adapter,FIPS 203-1024,samples,65,297250
+10,1,adapter,Eidos-512,keygen,150,1125291
+10,1,adapter,Eidos-512,import,150,722083
+10,1,adapter,Eidos-512,encap,150,530750
+10,1,adapter,Eidos-512,decap,150,963000
+10,1,adapter,Eidos-512,polys,150,121291
+10,1,adapter,Eidos-512,samples,150,629708
+10,1,adapter,Eidos-768,keygen,100,1276333
+10,1,adapter,Eidos-768,import,100,924333
+10,1,adapter,Eidos-768,encap,100,457208
+10,1,adapter,Eidos-768,decap,100,852750
+10,1,adapter,Eidos-768,polys,100,151334
+10,1,adapter,Eidos-768,samples,100,560958
+10,1,adapter,Eidos-1024,keygen,65,1294792
+10,1,adapter,Eidos-1024,import,65,984209
+10,1,adapter,Eidos-1024,encap,65,380625
+10,1,adapter,Eidos-1024,decap,65,740084
+10,1,adapter,Eidos-1024,polys,65,169750
+10,1,adapter,Eidos-1024,samples,65,469167
+11,0,registry,FIPS 203-512,keygen,150,673042
+11,0,registry,FIPS 203-512,import,150,407625
+11,0,registry,FIPS 203-512,encap,150,349333
+11,0,registry,FIPS 203-512,decap,150,572459
+11,0,registry,FIPS 203-512,polys,150,892583
+11,0,registry,FIPS 203-512,samples,150,753625
+11,0,registry,FIPS 203-768,keygen,100,780542
+11,0,registry,FIPS 203-768,import,100,524083
+11,0,registry,FIPS 203-768,encap,100,310000
+11,0,registry,FIPS 203-768,decap,100,514584
+11,0,registry,FIPS 203-768,polys,100,1222083
+11,0,registry,FIPS 203-768,samples,100,625125
+11,0,registry,FIPS 203-1024,keygen,65,744750
+11,0,registry,FIPS 203-1024,import,65,532791
+11,0,registry,FIPS 203-1024,encap,65,257375
+11,0,registry,FIPS 203-1024,decap,65,437250
+11,0,registry,FIPS 203-1024,polys,65,1342375
+11,0,registry,FIPS 203-1024,samples,65,526167
+11,0,registry,Eidos-512,keygen,150,2337541
+11,0,registry,Eidos-512,import,150,744166
+11,0,registry,Eidos-512,encap,150,1629750
+11,0,registry,Eidos-512,decap,150,2725208
+11,0,registry,Eidos-512,polys,150,508875
+11,0,registry,Eidos-512,samples,150,676833
+11,0,registry,Eidos-768,keygen,100,2415292
+11,0,registry,Eidos-768,import,100,942167
+11,0,registry,Eidos-768,encap,100,1495541
+11,0,registry,Eidos-768,decap,100,2484792
+11,0,registry,Eidos-768,polys,100,662625
+11,0,registry,Eidos-768,samples,100,560291
+11,0,registry,Eidos-1024,keygen,65,2305875
+11,0,registry,Eidos-1024,import,65,1005125
+11,0,registry,Eidos-1024,encap,65,1273167
+11,0,registry,Eidos-1024,decap,65,2133667
+11,0,registry,Eidos-1024,polys,65,713625
+11,0,registry,Eidos-1024,samples,65,464000
+11,1,adapter,FIPS 203-512,keygen,150,689833
+11,1,adapter,FIPS 203-512,import,150,416000
+11,1,adapter,FIPS 203-512,encap,150,372625
+11,1,adapter,FIPS 203-512,decap,150,608959
+11,1,adapter,FIPS 203-512,polys,150,111750
+11,1,adapter,FIPS 203-512,samples,150,423250
+11,1,adapter,FIPS 203-768,keygen,100,774625
+11,1,adapter,FIPS 203-768,import,100,533833
+11,1,adapter,FIPS 203-768,encap,100,342250
+11,1,adapter,FIPS 203-768,decap,100,556792
+11,1,adapter,FIPS 203-768,polys,100,148958
+11,1,adapter,FIPS 203-768,samples,100,371500
+11,1,adapter,FIPS 203-1024,keygen,65,743916
+11,1,adapter,FIPS 203-1024,import,65,532875
+11,1,adapter,FIPS 203-1024,encap,65,267125
+11,1,adapter,FIPS 203-1024,decap,65,448541
+11,1,adapter,FIPS 203-1024,polys,65,151916
+11,1,adapter,FIPS 203-1024,samples,65,313500
+11,1,adapter,Eidos-512,keygen,150,1127458
+11,1,adapter,Eidos-512,import,150,735083
+11,1,adapter,Eidos-512,encap,150,524542
+11,1,adapter,Eidos-512,decap,150,954334
+11,1,adapter,Eidos-512,polys,150,122041
+11,1,adapter,Eidos-512,samples,150,620958
+11,1,adapter,Eidos-768,keygen,100,1270208
+11,1,adapter,Eidos-768,import,100,920583
+11,1,adapter,Eidos-768,encap,100,466250
+11,1,adapter,Eidos-768,decap,100,846250
+11,1,adapter,Eidos-768,polys,100,152750
+11,1,adapter,Eidos-768,samples,100,562959
+11,1,adapter,Eidos-1024,keygen,65,1291375
+11,1,adapter,Eidos-1024,import,65,975083
+11,1,adapter,Eidos-1024,encap,65,386791
+11,1,adapter,Eidos-1024,decap,65,744833
+11,1,adapter,Eidos-1024,polys,65,162792
+11,1,adapter,Eidos-1024,samples,65,470250
+12,0,adapter,FIPS 203-512,keygen,150,679250
+12,0,adapter,FIPS 203-512,import,150,419583
+12,0,adapter,FIPS 203-512,encap,150,370708
+12,0,adapter,FIPS 203-512,decap,150,589958
+12,0,adapter,FIPS 203-512,polys,150,113167
+12,0,adapter,FIPS 203-512,samples,150,420500
+12,0,adapter,FIPS 203-768,keygen,100,779291
+12,0,adapter,FIPS 203-768,import,100,531125
+12,0,adapter,FIPS 203-768,encap,100,329958
+12,0,adapter,FIPS 203-768,decap,100,548167
+12,0,adapter,FIPS 203-768,polys,100,142792
+12,0,adapter,FIPS 203-768,samples,100,368084
+12,0,adapter,FIPS 203-1024,keygen,65,749709
+12,0,adapter,FIPS 203-1024,import,65,530917
+12,0,adapter,FIPS 203-1024,encap,65,273000
+12,0,adapter,FIPS 203-1024,decap,65,448166
+12,0,adapter,FIPS 203-1024,polys,65,155292
+12,0,adapter,FIPS 203-1024,samples,65,309125
+12,0,adapter,Eidos-512,keygen,150,1127291
+12,0,adapter,Eidos-512,import,150,729000
+12,0,adapter,Eidos-512,encap,150,531083
+12,0,adapter,Eidos-512,decap,150,953916
+12,0,adapter,Eidos-512,polys,150,114000
+12,0,adapter,Eidos-512,samples,150,626334
+12,0,adapter,Eidos-768,keygen,100,1291333
+12,0,adapter,Eidos-768,import,100,924833
+12,0,adapter,Eidos-768,encap,100,461750
+12,0,adapter,Eidos-768,decap,100,843125
+12,0,adapter,Eidos-768,polys,100,156500
+12,0,adapter,Eidos-768,samples,100,553375
+12,0,adapter,Eidos-1024,keygen,65,1288250
+12,0,adapter,Eidos-1024,import,65,988500
+12,0,adapter,Eidos-1024,encap,65,382000
+12,0,adapter,Eidos-1024,decap,65,729917
+12,0,adapter,Eidos-1024,polys,65,170500
+12,0,adapter,Eidos-1024,samples,65,459709
+12,1,registry,FIPS 203-512,keygen,150,677834
+12,1,registry,FIPS 203-512,import,150,406541
+12,1,registry,FIPS 203-512,encap,150,350250
+12,1,registry,FIPS 203-512,decap,150,564875
+12,1,registry,FIPS 203-512,polys,150,893625
+12,1,registry,FIPS 203-512,samples,150,739833
+12,1,registry,FIPS 203-768,keygen,100,771625
+12,1,registry,FIPS 203-768,import,100,540750
+12,1,registry,FIPS 203-768,encap,100,313167
+12,1,registry,FIPS 203-768,decap,100,529750
+12,1,registry,FIPS 203-768,polys,100,1195875
+12,1,registry,FIPS 203-768,samples,100,628375
+12,1,registry,FIPS 203-1024,keygen,65,737000
+12,1,registry,FIPS 203-1024,import,65,539708
+12,1,registry,FIPS 203-1024,encap,65,246708
+12,1,registry,FIPS 203-1024,decap,65,440875
+12,1,registry,FIPS 203-1024,polys,65,1352625
+12,1,registry,FIPS 203-1024,samples,65,525000
+12,1,registry,Eidos-512,keygen,150,2303917
+12,1,registry,Eidos-512,import,150,743417
+12,1,registry,Eidos-512,encap,150,4795958
+12,1,registry,Eidos-512,decap,150,2773625
+12,1,registry,Eidos-512,polys,150,500208
+12,1,registry,Eidos-512,samples,150,667083
+12,1,registry,Eidos-768,keygen,100,2323625
+12,1,registry,Eidos-768,import,100,904167
+12,1,registry,Eidos-768,encap,100,1419292
+12,1,registry,Eidos-768,decap,100,2369875
+12,1,registry,Eidos-768,polys,100,635375
+12,1,registry,Eidos-768,samples,100,543375
+12,1,registry,Eidos-1024,keygen,65,2208750
+12,1,registry,Eidos-1024,import,65,965458
+12,1,registry,Eidos-1024,encap,65,1210959
+12,1,registry,Eidos-1024,decap,65,2103125
+12,1,registry,Eidos-1024,polys,65,718125
+12,1,registry,Eidos-1024,samples,65,464666
+13,0,adapter,FIPS 203-512,keygen,150,689667
+13,0,adapter,FIPS 203-512,import,150,411000
+13,0,adapter,FIPS 203-512,encap,150,376167
+13,0,adapter,FIPS 203-512,decap,150,612917
+13,0,adapter,FIPS 203-512,polys,150,113791
+13,0,adapter,FIPS 203-512,samples,150,422208
+13,0,adapter,FIPS 203-768,keygen,100,780542
+13,0,adapter,FIPS 203-768,import,100,541334
+13,0,adapter,FIPS 203-768,encap,100,331208
+13,0,adapter,FIPS 203-768,decap,100,551541
+13,0,adapter,FIPS 203-768,polys,100,145584
+13,0,adapter,FIPS 203-768,samples,100,362250
+13,0,adapter,FIPS 203-1024,keygen,65,729667
+13,0,adapter,FIPS 203-1024,import,65,544041
+13,0,adapter,FIPS 203-1024,encap,65,258209
+13,0,adapter,FIPS 203-1024,decap,65,452125
+13,0,adapter,FIPS 203-1024,polys,65,157042
+13,0,adapter,FIPS 203-1024,samples,65,299084
+13,0,adapter,Eidos-512,keygen,150,1116541
+13,0,adapter,Eidos-512,import,150,732459
+13,0,adapter,Eidos-512,encap,150,534958
+13,0,adapter,Eidos-512,decap,150,954167
+13,0,adapter,Eidos-512,polys,150,120167
+13,0,adapter,Eidos-512,samples,150,628709
+13,0,adapter,Eidos-768,keygen,100,1282500
+13,0,adapter,Eidos-768,import,100,917958
+13,0,adapter,Eidos-768,encap,100,461459
+13,0,adapter,Eidos-768,decap,100,838125
+13,0,adapter,Eidos-768,polys,100,170792
+13,0,adapter,Eidos-768,samples,100,557250
+13,0,adapter,Eidos-1024,keygen,65,1288208
+13,0,adapter,Eidos-1024,import,65,959208
+13,0,adapter,Eidos-1024,encap,65,376750
+13,0,adapter,Eidos-1024,decap,65,736750
+13,0,adapter,Eidos-1024,polys,65,166500
+13,0,adapter,Eidos-1024,samples,65,469625
+13,1,registry,FIPS 203-512,keygen,150,681750
+13,1,registry,FIPS 203-512,import,150,410042
+13,1,registry,FIPS 203-512,encap,150,353708
+13,1,registry,FIPS 203-512,decap,150,565917
+13,1,registry,FIPS 203-512,polys,150,888833
+13,1,registry,FIPS 203-512,samples,150,749458
+13,1,registry,FIPS 203-768,keygen,100,783500
+13,1,registry,FIPS 203-768,import,100,537791
+13,1,registry,FIPS 203-768,encap,100,314166
+13,1,registry,FIPS 203-768,decap,100,516917
+13,1,registry,FIPS 203-768,polys,100,1200542
+13,1,registry,FIPS 203-768,samples,100,623209
+13,1,registry,FIPS 203-1024,keygen,65,730875
+13,1,registry,FIPS 203-1024,import,65,536750
+13,1,registry,FIPS 203-1024,encap,65,246417
+13,1,registry,FIPS 203-1024,decap,65,445958
+13,1,registry,FIPS 203-1024,polys,65,1319000
+13,1,registry,FIPS 203-1024,samples,65,522292
+13,1,registry,Eidos-512,keygen,150,2340625
+13,1,registry,Eidos-512,import,150,747625
+13,1,registry,Eidos-512,encap,150,1609000
+13,1,registry,Eidos-512,decap,150,2705959
+13,1,registry,Eidos-512,polys,150,484583
+13,1,registry,Eidos-512,samples,150,675000
+13,1,registry,Eidos-768,keygen,100,2400541
+13,1,registry,Eidos-768,import,100,951750
+13,1,registry,Eidos-768,encap,100,1467416
+13,1,registry,Eidos-768,decap,100,2474375
+13,1,registry,Eidos-768,polys,100,655666
+13,1,registry,Eidos-768,samples,100,578750
+13,1,registry,Eidos-1024,keygen,65,2291292
+13,1,registry,Eidos-1024,import,65,994209
+13,1,registry,Eidos-1024,encap,65,1197500
+13,1,registry,Eidos-1024,decap,65,2032958
+13,1,registry,Eidos-1024,polys,65,668875
+13,1,registry,Eidos-1024,samples,65,451084
+14,0,adapter,FIPS 203-512,keygen,150,656084
+14,0,adapter,FIPS 203-512,import,150,398542
+14,0,adapter,FIPS 203-512,encap,150,360375
+14,0,adapter,FIPS 203-512,decap,150,578542
+14,0,adapter,FIPS 203-512,polys,150,112917
+14,0,adapter,FIPS 203-512,samples,150,414125
+14,0,adapter,FIPS 203-768,keygen,100,744750
+14,0,adapter,FIPS 203-768,import,100,512500
+14,0,adapter,FIPS 203-768,encap,100,322834
+14,0,adapter,FIPS 203-768,decap,100,526750
+14,0,adapter,FIPS 203-768,polys,100,143291
+14,0,adapter,FIPS 203-768,samples,100,346041
+14,0,adapter,FIPS 203-1024,keygen,65,710083
+14,0,adapter,FIPS 203-1024,import,65,515583
+14,0,adapter,FIPS 203-1024,encap,65,251334
+14,0,adapter,FIPS 203-1024,decap,65,431000
+14,0,adapter,FIPS 203-1024,polys,65,152541
+14,0,adapter,FIPS 203-1024,samples,65,290167
+14,0,adapter,Eidos-512,keygen,150,1079500
+14,0,adapter,Eidos-512,import,150,695167
+14,0,adapter,Eidos-512,encap,150,509625
+14,0,adapter,Eidos-512,decap,150,911416
+14,0,adapter,Eidos-512,polys,150,116500
+14,0,adapter,Eidos-512,samples,150,599458
+14,0,adapter,Eidos-768,keygen,100,1239041
+14,0,adapter,Eidos-768,import,100,887333
+14,0,adapter,Eidos-768,encap,100,443042
+14,0,adapter,Eidos-768,decap,100,822375
+14,0,adapter,Eidos-768,polys,100,153250
+14,0,adapter,Eidos-768,samples,100,550334
+14,0,adapter,Eidos-1024,keygen,65,1239333
+14,0,adapter,Eidos-1024,import,65,935875
+14,0,adapter,Eidos-1024,encap,65,366334
+14,0,adapter,Eidos-1024,decap,65,705708
+14,0,adapter,Eidos-1024,polys,65,162375
+14,0,adapter,Eidos-1024,samples,65,451333
+14,1,registry,FIPS 203-512,keygen,150,647125
+14,1,registry,FIPS 203-512,import,150,389916
+14,1,registry,FIPS 203-512,encap,150,336958
+14,1,registry,FIPS 203-512,decap,150,542167
+14,1,registry,FIPS 203-512,polys,150,854458
+14,1,registry,FIPS 203-512,samples,150,714583
+14,1,registry,FIPS 203-768,keygen,100,745500
+14,1,registry,FIPS 203-768,import,100,507917
+14,1,registry,FIPS 203-768,encap,100,302917
+14,1,registry,FIPS 203-768,decap,100,502292
+14,1,registry,FIPS 203-768,polys,100,1153667
+14,1,registry,FIPS 203-768,samples,100,595333
+14,1,registry,FIPS 203-1024,keygen,65,705375
+14,1,registry,FIPS 203-1024,import,65,514458
+14,1,registry,FIPS 203-1024,encap,65,239333
+14,1,registry,FIPS 203-1024,decap,65,419208
+14,1,registry,FIPS 203-1024,polys,65,1270250
+14,1,registry,FIPS 203-1024,samples,65,498708
+14,1,registry,Eidos-512,keygen,150,2232333
+14,1,registry,Eidos-512,import,150,715750
+14,1,registry,Eidos-512,encap,150,1548250
+14,1,registry,Eidos-512,decap,150,2599125
+14,1,registry,Eidos-512,polys,150,464958
+14,1,registry,Eidos-512,samples,150,644792
+14,1,registry,Eidos-768,keygen,100,2309416
+14,1,registry,Eidos-768,import,100,902958
+14,1,registry,Eidos-768,encap,100,1399375
+14,1,registry,Eidos-768,decap,100,2395625
+14,1,registry,Eidos-768,polys,100,632458
+14,1,registry,Eidos-768,samples,100,549542
+14,1,registry,Eidos-1024,keygen,65,2200250
+14,1,registry,Eidos-1024,import,65,960542
+14,1,registry,Eidos-1024,encap,65,1198500
+14,1,registry,Eidos-1024,decap,65,2031250
+14,1,registry,Eidos-1024,polys,65,668917
+14,1,registry,Eidos-1024,samples,65,447625
+15,0,adapter,FIPS 203-512,keygen,150,660500
+15,0,adapter,FIPS 203-512,import,150,393875
+15,0,adapter,FIPS 203-512,encap,150,360000
+15,0,adapter,FIPS 203-512,decap,150,576958
+15,0,adapter,FIPS 203-512,polys,150,109167
+15,0,adapter,FIPS 203-512,samples,150,412250
+15,0,adapter,FIPS 203-768,keygen,100,746417
+15,0,adapter,FIPS 203-768,import,100,511542
+15,0,adapter,FIPS 203-768,encap,100,321417
+15,0,adapter,FIPS 203-768,decap,100,525208
+15,0,adapter,FIPS 203-768,polys,100,141500
+15,0,adapter,FIPS 203-768,samples,100,345250
+15,0,adapter,FIPS 203-1024,keygen,65,709750
+15,0,adapter,FIPS 203-1024,import,65,520042
+15,0,adapter,FIPS 203-1024,encap,65,251250
+15,0,adapter,FIPS 203-1024,decap,65,431000
+15,0,adapter,FIPS 203-1024,polys,65,151000
+15,0,adapter,FIPS 203-1024,samples,65,289000
+15,0,adapter,Eidos-512,keygen,150,1078416
+15,0,adapter,Eidos-512,import,150,696875
+15,0,adapter,Eidos-512,encap,150,507584
+15,0,adapter,Eidos-512,decap,150,911583
+15,0,adapter,Eidos-512,polys,150,116417
+15,0,adapter,Eidos-512,samples,150,597000
+15,0,adapter,Eidos-768,keygen,100,1222959
+15,0,adapter,Eidos-768,import,100,885208
+15,0,adapter,Eidos-768,encap,100,440167
+15,0,adapter,Eidos-768,decap,100,808542
+15,0,adapter,Eidos-768,polys,100,152667
+15,0,adapter,Eidos-768,samples,100,550875
+15,0,adapter,Eidos-1024,keygen,65,1234500
+15,0,adapter,Eidos-1024,import,65,938458
+15,0,adapter,Eidos-1024,encap,65,363042
+15,0,adapter,Eidos-1024,decap,65,702334
+15,0,adapter,Eidos-1024,polys,65,160708
+15,0,adapter,Eidos-1024,samples,65,459000
+15,1,registry,FIPS 203-512,keygen,150,644541
+15,1,registry,FIPS 203-512,import,150,394875
+15,1,registry,FIPS 203-512,encap,150,337667
+15,1,registry,FIPS 203-512,decap,150,542250
+15,1,registry,FIPS 203-512,polys,150,858750
+15,1,registry,FIPS 203-512,samples,150,718292
+15,1,registry,FIPS 203-768,keygen,100,751208
+15,1,registry,FIPS 203-768,import,100,507000
+15,1,registry,FIPS 203-768,encap,100,303042
+15,1,registry,FIPS 203-768,decap,100,502666
+15,1,registry,FIPS 203-768,polys,100,1157167
+15,1,registry,FIPS 203-768,samples,100,596250
+15,1,registry,FIPS 203-1024,keygen,65,706625
+15,1,registry,FIPS 203-1024,import,65,515666
+15,1,registry,FIPS 203-1024,encap,65,240958
+15,1,registry,FIPS 203-1024,decap,65,420833
+15,1,registry,FIPS 203-1024,polys,65,1274666
+15,1,registry,FIPS 203-1024,samples,65,499041
+15,1,registry,Eidos-512,keygen,150,2237500
+15,1,registry,Eidos-512,import,150,712500
+15,1,registry,Eidos-512,encap,150,1538584
+15,1,registry,Eidos-512,decap,150,2585875
+15,1,registry,Eidos-512,polys,150,470166
+15,1,registry,Eidos-512,samples,150,644417
+15,1,registry,Eidos-768,keygen,100,2313833
+15,1,registry,Eidos-768,import,100,940667
+15,1,registry,Eidos-768,encap,100,1416666
+15,1,registry,Eidos-768,decap,100,2367083
+15,1,registry,Eidos-768,polys,100,622833
+15,1,registry,Eidos-768,samples,100,542250
+15,1,registry,Eidos-1024,keygen,65,2217875
+15,1,registry,Eidos-1024,import,65,980083
+15,1,registry,Eidos-1024,encap,65,1198250
+15,1,registry,Eidos-1024,decap,65,2028833
+15,1,registry,Eidos-1024,polys,65,672083
+15,1,registry,Eidos-1024,samples,65,446875
+16,0,registry,FIPS 203-512,keygen,150,649125
+16,0,registry,FIPS 203-512,import,150,401084
+16,0,registry,FIPS 203-512,encap,150,343500
+16,0,registry,FIPS 203-512,decap,150,551250
+16,0,registry,FIPS 203-512,polys,150,854166
+16,0,registry,FIPS 203-512,samples,150,716208
+16,0,registry,FIPS 203-768,keygen,100,749625
+16,0,registry,FIPS 203-768,import,100,506875
+16,0,registry,FIPS 203-768,encap,100,304542
+16,0,registry,FIPS 203-768,decap,100,504417
+16,0,registry,FIPS 203-768,polys,100,1151125
+16,0,registry,FIPS 203-768,samples,100,595542
+16,0,registry,FIPS 203-1024,keygen,65,702584
+16,0,registry,FIPS 203-1024,import,65,514125
+16,0,registry,FIPS 203-1024,encap,65,239750
+16,0,registry,FIPS 203-1024,decap,65,455792
+16,0,registry,FIPS 203-1024,polys,65,1264542
+16,0,registry,FIPS 203-1024,samples,65,498791
+16,0,registry,Eidos-512,keygen,150,2254708
+16,0,registry,Eidos-512,import,150,716208
+16,0,registry,Eidos-512,encap,150,1552208
+16,0,registry,Eidos-512,decap,150,2595666
+16,0,registry,Eidos-512,polys,150,468375
+16,0,registry,Eidos-512,samples,150,644500
+16,0,registry,Eidos-768,keygen,100,2320250
+16,0,registry,Eidos-768,import,100,909292
+16,0,registry,Eidos-768,encap,100,1415459
+16,0,registry,Eidos-768,decap,100,2422459
+16,0,registry,Eidos-768,polys,100,625791
+16,0,registry,Eidos-768,samples,100,542875
+16,0,registry,Eidos-1024,keygen,65,2204750
+16,0,registry,Eidos-1024,import,65,965834
+16,0,registry,Eidos-1024,encap,65,1206791
+16,0,registry,Eidos-1024,decap,65,2039000
+16,0,registry,Eidos-1024,polys,65,673000
+16,0,registry,Eidos-1024,samples,65,446958
+16,1,adapter,FIPS 203-512,keygen,150,663750
+16,1,adapter,FIPS 203-512,import,150,396125
+16,1,adapter,FIPS 203-512,encap,150,364750
+16,1,adapter,FIPS 203-512,decap,150,577000
+16,1,adapter,FIPS 203-512,polys,150,109125
+16,1,adapter,FIPS 203-512,samples,150,410291
+16,1,adapter,FIPS 203-768,keygen,100,745583
+16,1,adapter,FIPS 203-768,import,100,513209
+16,1,adapter,FIPS 203-768,encap,100,320208
+16,1,adapter,FIPS 203-768,decap,100,525667
+16,1,adapter,FIPS 203-768,polys,100,142750
+16,1,adapter,FIPS 203-768,samples,100,345333
+16,1,adapter,FIPS 203-1024,keygen,65,713792
+16,1,adapter,FIPS 203-1024,import,65,514708
+16,1,adapter,FIPS 203-1024,encap,65,252459
+16,1,adapter,FIPS 203-1024,decap,65,431333
+16,1,adapter,FIPS 203-1024,polys,65,151542
+16,1,adapter,FIPS 203-1024,samples,65,288458
+16,1,adapter,Eidos-512,keygen,150,1079666
+16,1,adapter,Eidos-512,import,150,697625
+16,1,adapter,Eidos-512,encap,150,513917
+16,1,adapter,Eidos-512,decap,150,913250
+16,1,adapter,Eidos-512,polys,150,117416
+16,1,adapter,Eidos-512,samples,150,597750
+16,1,adapter,Eidos-768,keygen,100,1222500
+16,1,adapter,Eidos-768,import,100,890167
+16,1,adapter,Eidos-768,encap,100,442250
+16,1,adapter,Eidos-768,decap,100,808667
+16,1,adapter,Eidos-768,polys,100,152959
+16,1,adapter,Eidos-768,samples,100,538250
+16,1,adapter,Eidos-1024,keygen,65,1236167
+16,1,adapter,Eidos-1024,import,65,934083
+16,1,adapter,Eidos-1024,encap,65,364125
+16,1,adapter,Eidos-1024,decap,65,703375
+16,1,adapter,Eidos-1024,polys,65,165000
+16,1,adapter,Eidos-1024,samples,65,455417
+17,0,adapter,FIPS 203-512,keygen,150,659709
+17,0,adapter,FIPS 203-512,import,150,395958
+17,0,adapter,FIPS 203-512,encap,150,360666
+17,0,adapter,FIPS 203-512,decap,150,575917
+17,0,adapter,FIPS 203-512,polys,150,109083
+17,0,adapter,FIPS 203-512,samples,150,415625
+17,0,adapter,FIPS 203-768,keygen,100,745750
+17,0,adapter,FIPS 203-768,import,100,512666
+17,0,adapter,FIPS 203-768,encap,100,320209
+17,0,adapter,FIPS 203-768,decap,100,525709
+17,0,adapter,FIPS 203-768,polys,100,143834
+17,0,adapter,FIPS 203-768,samples,100,344708
+17,0,adapter,FIPS 203-1024,keygen,65,711792
+17,0,adapter,FIPS 203-1024,import,65,516042
+17,0,adapter,FIPS 203-1024,encap,65,251000
+17,0,adapter,FIPS 203-1024,decap,65,430583
+17,0,adapter,FIPS 203-1024,polys,65,151750
+17,0,adapter,FIPS 203-1024,samples,65,287875
+17,0,adapter,Eidos-512,keygen,150,1075875
+17,0,adapter,Eidos-512,import,150,695792
+17,0,adapter,Eidos-512,encap,150,506542
+17,0,adapter,Eidos-512,decap,150,910250
+17,0,adapter,Eidos-512,polys,150,116333
+17,0,adapter,Eidos-512,samples,150,596042
+17,0,adapter,Eidos-768,keygen,100,1226250
+17,0,adapter,Eidos-768,import,100,882875
+17,0,adapter,Eidos-768,encap,100,440375
+17,0,adapter,Eidos-768,decap,100,806041
+17,0,adapter,Eidos-768,polys,100,163500
+17,0,adapter,Eidos-768,samples,100,537917
+17,0,adapter,Eidos-1024,keygen,65,1230000
+17,0,adapter,Eidos-1024,import,65,935875
+17,0,adapter,Eidos-1024,encap,65,364208
+17,0,adapter,Eidos-1024,decap,65,701250
+17,0,adapter,Eidos-1024,polys,65,161458
+17,0,adapter,Eidos-1024,samples,65,447791
+17,1,registry,FIPS 203-512,keygen,150,645542
+17,1,registry,FIPS 203-512,import,150,394625
+17,1,registry,FIPS 203-512,encap,150,336000
+17,1,registry,FIPS 203-512,decap,150,543792
+17,1,registry,FIPS 203-512,polys,150,867083
+17,1,registry,FIPS 203-512,samples,150,718125
+17,1,registry,FIPS 203-768,keygen,100,746166
+17,1,registry,FIPS 203-768,import,100,507958
+17,1,registry,FIPS 203-768,encap,100,304000
+17,1,registry,FIPS 203-768,decap,100,503208
+17,1,registry,FIPS 203-768,polys,100,1155666
+17,1,registry,FIPS 203-768,samples,100,597750
+17,1,registry,FIPS 203-1024,keygen,65,703375
+17,1,registry,FIPS 203-1024,import,65,527667
+17,1,registry,FIPS 203-1024,encap,65,243292
+17,1,registry,FIPS 203-1024,decap,65,428666
+17,1,registry,FIPS 203-1024,polys,65,1274292
+17,1,registry,FIPS 203-1024,samples,65,498375
+17,1,registry,Eidos-512,keygen,150,2238542
+17,1,registry,Eidos-512,import,150,714417
+17,1,registry,Eidos-512,encap,150,1538250
+17,1,registry,Eidos-512,decap,150,2578500
+17,1,registry,Eidos-512,polys,150,467000
+17,1,registry,Eidos-512,samples,150,645042
+17,1,registry,Eidos-768,keygen,100,2317583
+17,1,registry,Eidos-768,import,100,906000
+17,1,registry,Eidos-768,encap,100,1415625
+17,1,registry,Eidos-768,decap,100,2367000
+17,1,registry,Eidos-768,polys,100,619292
+17,1,registry,Eidos-768,samples,100,542750
+17,1,registry,Eidos-1024,keygen,65,2225417
+17,1,registry,Eidos-1024,import,65,975958
+17,1,registry,Eidos-1024,encap,65,1222166
+17,1,registry,Eidos-1024,decap,65,2030959
+17,1,registry,Eidos-1024,polys,65,689584
+17,1,registry,Eidos-1024,samples,65,452458
+18,0,registry,FIPS 203-512,keygen,150,648333
+18,0,registry,FIPS 203-512,import,150,388500
+18,0,registry,FIPS 203-512,encap,150,341041
+18,0,registry,FIPS 203-512,decap,150,545708
+18,0,registry,FIPS 203-512,polys,150,854666
+18,0,registry,FIPS 203-512,samples,150,730917
+18,0,registry,FIPS 203-768,keygen,100,765792
+18,0,registry,FIPS 203-768,import,100,517417
+18,0,registry,FIPS 203-768,encap,100,304167
+18,0,registry,FIPS 203-768,decap,100,503833
+18,0,registry,FIPS 203-768,polys,100,1150959
+18,0,registry,FIPS 203-768,samples,100,593458
+18,0,registry,FIPS 203-1024,keygen,65,702709
+18,0,registry,FIPS 203-1024,import,65,514875
+18,0,registry,FIPS 203-1024,encap,65,239750
+18,0,registry,FIPS 203-1024,decap,65,421459
+18,0,registry,FIPS 203-1024,polys,65,1266291
+18,0,registry,FIPS 203-1024,samples,65,499833
+18,0,registry,Eidos-512,keygen,150,2257083
+18,0,registry,Eidos-512,import,150,711917
+18,0,registry,Eidos-512,encap,150,1550167
+18,0,registry,Eidos-512,decap,150,2599042
+18,0,registry,Eidos-512,polys,150,466208
+18,0,registry,Eidos-512,samples,150,645208
+18,0,registry,Eidos-768,keygen,100,2322459
+18,0,registry,Eidos-768,import,100,906333
+18,0,registry,Eidos-768,encap,100,1403458
+18,0,registry,Eidos-768,decap,100,2371041
+18,0,registry,Eidos-768,polys,100,619625
+18,0,registry,Eidos-768,samples,100,546208
+18,0,registry,Eidos-1024,keygen,65,2210500
+18,0,registry,Eidos-1024,import,65,968458
+18,0,registry,Eidos-1024,encap,65,1205959
+18,0,registry,Eidos-1024,decap,65,2040083
+18,0,registry,Eidos-1024,polys,65,673750
+18,0,registry,Eidos-1024,samples,65,447083
+18,1,adapter,FIPS 203-512,keygen,150,659041
+18,1,adapter,FIPS 203-512,import,150,394084
+18,1,adapter,FIPS 203-512,encap,150,364334
+18,1,adapter,FIPS 203-512,decap,150,583083
+18,1,adapter,FIPS 203-512,polys,150,110417
+18,1,adapter,FIPS 203-512,samples,150,413750
+18,1,adapter,FIPS 203-768,keygen,100,745709
+18,1,adapter,FIPS 203-768,import,100,513833
+18,1,adapter,FIPS 203-768,encap,100,321583
+18,1,adapter,FIPS 203-768,decap,100,527083
+18,1,adapter,FIPS 203-768,polys,100,143708
+18,1,adapter,FIPS 203-768,samples,100,344083
+18,1,adapter,FIPS 203-1024,keygen,65,709875
+18,1,adapter,FIPS 203-1024,import,65,513875
+18,1,adapter,FIPS 203-1024,encap,65,253792
+18,1,adapter,FIPS 203-1024,decap,65,432250
+18,1,adapter,FIPS 203-1024,polys,65,151792
+18,1,adapter,FIPS 203-1024,samples,65,288833
+18,1,adapter,Eidos-512,keygen,150,1076500
+18,1,adapter,Eidos-512,import,150,698375
+18,1,adapter,Eidos-512,encap,150,507792
+18,1,adapter,Eidos-512,decap,150,910416
+18,1,adapter,Eidos-512,polys,150,116625
+18,1,adapter,Eidos-512,samples,150,596416
+18,1,adapter,Eidos-768,keygen,100,1221542
+18,1,adapter,Eidos-768,import,100,883333
+18,1,adapter,Eidos-768,encap,100,445833
+18,1,adapter,Eidos-768,decap,100,807708
+18,1,adapter,Eidos-768,polys,100,153000
+18,1,adapter,Eidos-768,samples,100,539333
+18,1,adapter,Eidos-1024,keygen,65,1231083
+18,1,adapter,Eidos-1024,import,65,933875
+18,1,adapter,Eidos-1024,encap,65,363708
+18,1,adapter,Eidos-1024,decap,65,701834
+18,1,adapter,Eidos-1024,polys,65,161500
+18,1,adapter,Eidos-1024,samples,65,449167
+19,0,registry,FIPS 203-512,keygen,150,647666
+19,0,registry,FIPS 203-512,import,150,392500
+19,0,registry,FIPS 203-512,encap,150,342625
+19,0,registry,FIPS 203-512,decap,150,547625
+19,0,registry,FIPS 203-512,polys,150,875625
+19,0,registry,FIPS 203-512,samples,150,722916
+19,0,registry,FIPS 203-768,keygen,100,744666
+19,0,registry,FIPS 203-768,import,100,506458
+19,0,registry,FIPS 203-768,encap,100,308708
+19,0,registry,FIPS 203-768,decap,100,503958
+19,0,registry,FIPS 203-768,polys,100,1159667
+19,0,registry,FIPS 203-768,samples,100,595833
+19,0,registry,FIPS 203-1024,keygen,65,701583
+19,0,registry,FIPS 203-1024,import,65,516250
+19,0,registry,FIPS 203-1024,encap,65,241917
+19,0,registry,FIPS 203-1024,decap,65,432250
+19,0,registry,FIPS 203-1024,polys,65,1299708
+19,0,registry,FIPS 203-1024,samples,65,499666
+19,0,registry,Eidos-512,keygen,150,2227417
+19,0,registry,Eidos-512,import,150,710708
+19,0,registry,Eidos-512,encap,150,1539667
+19,0,registry,Eidos-512,decap,150,2577167
+19,0,registry,Eidos-512,polys,150,477833
+19,0,registry,Eidos-512,samples,150,645792
+19,0,registry,Eidos-768,keygen,100,2307167
+19,0,registry,Eidos-768,import,100,901916
+19,0,registry,Eidos-768,encap,100,1401333
+19,0,registry,Eidos-768,decap,100,2361500
+19,0,registry,Eidos-768,polys,100,637750
+19,0,registry,Eidos-768,samples,100,542208
+19,0,registry,Eidos-1024,keygen,65,2193334
+19,0,registry,Eidos-1024,import,65,958208
+19,0,registry,Eidos-1024,encap,65,1199625
+19,0,registry,Eidos-1024,decap,65,2025083
+19,0,registry,Eidos-1024,polys,65,685708
+19,0,registry,Eidos-1024,samples,65,447416
+19,1,adapter,FIPS 203-512,keygen,150,657375
+19,1,adapter,FIPS 203-512,import,150,394292
+19,1,adapter,FIPS 203-512,encap,150,363916
+19,1,adapter,FIPS 203-512,decap,150,576875
+19,1,adapter,FIPS 203-512,polys,150,112042
+19,1,adapter,FIPS 203-512,samples,150,414250
+19,1,adapter,FIPS 203-768,keygen,100,751458
+19,1,adapter,FIPS 203-768,import,100,511875
+19,1,adapter,FIPS 203-768,encap,100,322208
+19,1,adapter,FIPS 203-768,decap,100,547292
+19,1,adapter,FIPS 203-768,polys,100,143833
+19,1,adapter,FIPS 203-768,samples,100,359000
+19,1,adapter,FIPS 203-1024,keygen,65,720333
+19,1,adapter,FIPS 203-1024,import,65,515167
+19,1,adapter,FIPS 203-1024,encap,65,252250
+19,1,adapter,FIPS 203-1024,decap,65,431375
+19,1,adapter,FIPS 203-1024,polys,65,151167
+19,1,adapter,FIPS 203-1024,samples,65,290417
+19,1,adapter,Eidos-512,keygen,150,1079458
+19,1,adapter,Eidos-512,import,150,696959
+19,1,adapter,Eidos-512,encap,150,505417
+19,1,adapter,Eidos-512,decap,150,909042
+19,1,adapter,Eidos-512,polys,150,116125
+19,1,adapter,Eidos-512,samples,150,596042
+19,1,adapter,Eidos-768,keygen,100,1221083
+19,1,adapter,Eidos-768,import,100,881834
+19,1,adapter,Eidos-768,encap,100,438833
+19,1,adapter,Eidos-768,decap,100,807791
+19,1,adapter,Eidos-768,polys,100,153209
+19,1,adapter,Eidos-768,samples,100,541333
+19,1,adapter,Eidos-1024,keygen,65,1232666
+19,1,adapter,Eidos-1024,import,65,931583
+19,1,adapter,Eidos-1024,encap,65,363750
+19,1,adapter,Eidos-1024,decap,65,704041
+19,1,adapter,Eidos-1024,polys,65,161459
+19,1,adapter,Eidos-1024,samples,65,447250
+20,0,registry,FIPS 203-512,keygen,150,646708
+20,0,registry,FIPS 203-512,import,150,391084
+20,0,registry,FIPS 203-512,encap,150,335125
+20,0,registry,FIPS 203-512,decap,150,543000
+20,0,registry,FIPS 203-512,polys,150,846000
+20,0,registry,FIPS 203-512,samples,150,718584
+20,0,registry,FIPS 203-768,keygen,100,745333
+20,0,registry,FIPS 203-768,import,100,506792
+20,0,registry,FIPS 203-768,encap,100,304250
+20,0,registry,FIPS 203-768,decap,100,502500
+20,0,registry,FIPS 203-768,polys,100,1152209
+20,0,registry,FIPS 203-768,samples,100,598625
+20,0,registry,FIPS 203-1024,keygen,65,704250
+20,0,registry,FIPS 203-1024,import,65,514625
+20,0,registry,FIPS 203-1024,encap,65,239208
+20,0,registry,FIPS 203-1024,decap,65,420042
+20,0,registry,FIPS 203-1024,polys,65,1262500
+20,0,registry,FIPS 203-1024,samples,65,499667
+20,0,registry,Eidos-512,keygen,150,2244583
+20,0,registry,Eidos-512,import,150,718875
+20,0,registry,Eidos-512,encap,150,1550375
+20,0,registry,Eidos-512,decap,150,2588792
+20,0,registry,Eidos-512,polys,150,465542
+20,0,registry,Eidos-512,samples,150,644083
+20,0,registry,Eidos-768,keygen,100,2316167
+20,0,registry,Eidos-768,import,100,906958
+20,0,registry,Eidos-768,encap,100,1401750
+20,0,registry,Eidos-768,decap,100,2353959
+20,0,registry,Eidos-768,polys,100,617041
+20,0,registry,Eidos-768,samples,100,543042
+20,0,registry,Eidos-1024,keygen,65,2199042
+20,0,registry,Eidos-1024,import,65,960417
+20,0,registry,Eidos-1024,encap,65,1203125
+20,0,registry,Eidos-1024,decap,65,2032208
+20,0,registry,Eidos-1024,polys,65,664833
+20,0,registry,Eidos-1024,samples,65,447125
+20,1,adapter,FIPS 203-512,keygen,150,656209
+20,1,adapter,FIPS 203-512,import,150,394958
+20,1,adapter,FIPS 203-512,encap,150,360959
+20,1,adapter,FIPS 203-512,decap,150,586500
+20,1,adapter,FIPS 203-512,polys,150,111125
+20,1,adapter,FIPS 203-512,samples,150,416125
+20,1,adapter,FIPS 203-768,keygen,100,759959
+20,1,adapter,FIPS 203-768,import,100,520250
+20,1,adapter,FIPS 203-768,encap,100,324292
+20,1,adapter,FIPS 203-768,decap,100,539917
+20,1,adapter,FIPS 203-768,polys,100,142833
+20,1,adapter,FIPS 203-768,samples,100,354333
+20,1,adapter,FIPS 203-1024,keygen,65,726791
+20,1,adapter,FIPS 203-1024,import,65,530042
+20,1,adapter,FIPS 203-1024,encap,65,257833
+20,1,adapter,FIPS 203-1024,decap,65,441958
+20,1,adapter,FIPS 203-1024,polys,65,153875
+20,1,adapter,FIPS 203-1024,samples,65,296458
+20,1,adapter,Eidos-512,keygen,150,1112875
+20,1,adapter,Eidos-512,import,150,717250
+20,1,adapter,Eidos-512,encap,150,523584
+20,1,adapter,Eidos-512,decap,150,985709
+20,1,adapter,Eidos-512,polys,150,129208
+20,1,adapter,Eidos-512,samples,150,623625
+20,1,adapter,Eidos-768,keygen,100,1255375
+20,1,adapter,Eidos-768,import,100,906666
+20,1,adapter,Eidos-768,encap,100,457333
+20,1,adapter,Eidos-768,decap,100,829167
+20,1,adapter,Eidos-768,polys,100,154000
+20,1,adapter,Eidos-768,samples,100,557375
+20,1,adapter,Eidos-1024,keygen,65,1262125
+20,1,adapter,Eidos-1024,import,65,963417
+20,1,adapter,Eidos-1024,encap,65,372666
+20,1,adapter,Eidos-1024,decap,65,724417
+20,1,adapter,Eidos-1024,polys,65,163791
+20,1,adapter,Eidos-1024,samples,65,459625
+21,0,adapter,FIPS 203-512,keygen,150,673167
+21,0,adapter,FIPS 203-512,import,150,402708
+21,0,adapter,FIPS 203-512,encap,150,370458
+21,0,adapter,FIPS 203-512,decap,150,597791
+21,0,adapter,FIPS 203-512,polys,150,116958
+21,0,adapter,FIPS 203-512,samples,150,422583
+21,0,adapter,FIPS 203-768,keygen,100,785958
+21,0,adapter,FIPS 203-768,import,100,532500
+21,0,adapter,FIPS 203-768,encap,100,330375
+21,0,adapter,FIPS 203-768,decap,100,539459
+21,0,adapter,FIPS 203-768,polys,100,145166
+21,0,adapter,FIPS 203-768,samples,100,360000
+21,0,adapter,FIPS 203-1024,keygen,65,734958
+21,0,adapter,FIPS 203-1024,import,65,528459
+21,0,adapter,FIPS 203-1024,encap,65,258875
+21,0,adapter,FIPS 203-1024,decap,65,450166
+21,0,adapter,FIPS 203-1024,polys,65,155625
+21,0,adapter,FIPS 203-1024,samples,65,295375
+21,0,adapter,Eidos-512,keygen,150,1104625
+21,0,adapter,Eidos-512,import,150,715458
+21,0,adapter,Eidos-512,encap,150,527792
+21,0,adapter,Eidos-512,decap,150,943042
+21,0,adapter,Eidos-512,polys,150,116334
+21,0,adapter,Eidos-512,samples,150,618875
+21,0,adapter,Eidos-768,keygen,100,1251042
+21,0,adapter,Eidos-768,import,100,912709
+21,0,adapter,Eidos-768,encap,100,449917
+21,0,adapter,Eidos-768,decap,100,832125
+21,0,adapter,Eidos-768,polys,100,153000
+21,0,adapter,Eidos-768,samples,100,552209
+21,0,adapter,Eidos-1024,keygen,65,1262292
+21,0,adapter,Eidos-1024,import,65,973167
+21,0,adapter,Eidos-1024,encap,65,372458
+21,0,adapter,Eidos-1024,decap,65,719625
+21,0,adapter,Eidos-1024,polys,65,163667
+21,0,adapter,Eidos-1024,samples,65,458542
+21,1,registry,FIPS 203-512,keygen,150,660250
+21,1,registry,FIPS 203-512,import,150,397625
+21,1,registry,FIPS 203-512,encap,150,344208
+21,1,registry,FIPS 203-512,decap,150,559041
+21,1,registry,FIPS 203-512,polys,150,924000
+21,1,registry,FIPS 203-512,samples,150,763709
+21,1,registry,FIPS 203-768,keygen,100,773917
+21,1,registry,FIPS 203-768,import,100,527250
+21,1,registry,FIPS 203-768,encap,100,309625
+21,1,registry,FIPS 203-768,decap,100,520500
+21,1,registry,FIPS 203-768,polys,100,1231250
+21,1,registry,FIPS 203-768,samples,100,621209
+21,1,registry,FIPS 203-1024,keygen,65,725959
+21,1,registry,FIPS 203-1024,import,65,545166
+21,1,registry,FIPS 203-1024,encap,65,245375
+21,1,registry,FIPS 203-1024,decap,65,438791
+21,1,registry,FIPS 203-1024,polys,65,1324083
+21,1,registry,FIPS 203-1024,samples,65,511667
+21,1,registry,Eidos-512,keygen,150,2315042
+21,1,registry,Eidos-512,import,150,750875
+21,1,registry,Eidos-512,encap,150,1641250
+21,1,registry,Eidos-512,decap,150,2692833
+21,1,registry,Eidos-512,polys,150,487500
+21,1,registry,Eidos-512,samples,150,671541
+21,1,registry,Eidos-768,keygen,100,2395792
+21,1,registry,Eidos-768,import,100,949459
+21,1,registry,Eidos-768,encap,100,1472250
+21,1,registry,Eidos-768,decap,100,2397958
+21,1,registry,Eidos-768,polys,100,628250
+21,1,registry,Eidos-768,samples,100,544167
+21,1,registry,Eidos-1024,keygen,65,2204500
+21,1,registry,Eidos-1024,import,65,976291
+21,1,registry,Eidos-1024,encap,65,1214375
+21,1,registry,Eidos-1024,decap,65,2035083
+21,1,registry,Eidos-1024,polys,65,668875
+21,1,registry,Eidos-1024,samples,65,447875
+22,0,registry,FIPS 203-512,keygen,150,644917
+22,0,registry,FIPS 203-512,import,150,390541
+22,0,registry,FIPS 203-512,encap,150,335833
+22,0,registry,FIPS 203-512,decap,150,543042
+22,0,registry,FIPS 203-512,polys,150,854000
+22,0,registry,FIPS 203-512,samples,150,714541
+22,0,registry,FIPS 203-768,keygen,100,746875
+22,0,registry,FIPS 203-768,import,100,507166
+22,0,registry,FIPS 203-768,encap,100,301750
+22,0,registry,FIPS 203-768,decap,100,502458
+22,0,registry,FIPS 203-768,polys,100,1152500
+22,0,registry,FIPS 203-768,samples,100,595917
+22,0,registry,FIPS 203-1024,keygen,65,705459
+22,0,registry,FIPS 203-1024,import,65,515167
+22,0,registry,FIPS 203-1024,encap,65,243375
+22,0,registry,FIPS 203-1024,decap,65,420000
+22,0,registry,FIPS 203-1024,polys,65,1266042
+22,0,registry,FIPS 203-1024,samples,65,500000
+22,0,registry,Eidos-512,keygen,150,2231083
+22,0,registry,Eidos-512,import,150,709750
+22,0,registry,Eidos-512,encap,150,1539916
+22,0,registry,Eidos-512,decap,150,2581875
+22,0,registry,Eidos-512,polys,150,467750
+22,0,registry,Eidos-512,samples,150,645084
+22,0,registry,Eidos-768,keygen,100,2334334
+22,0,registry,Eidos-768,import,100,906625
+22,0,registry,Eidos-768,encap,100,1419709
+22,0,registry,Eidos-768,decap,100,2406708
+22,0,registry,Eidos-768,polys,100,622416
+22,0,registry,Eidos-768,samples,100,543708
+22,0,registry,Eidos-1024,keygen,65,2199792
+22,0,registry,Eidos-1024,import,65,960875
+22,0,registry,Eidos-1024,encap,65,1200375
+22,0,registry,Eidos-1024,decap,65,2028708
+22,0,registry,Eidos-1024,polys,65,666917
+22,0,registry,Eidos-1024,samples,65,447167
+22,1,adapter,FIPS 203-512,keygen,150,657667
+22,1,adapter,FIPS 203-512,import,150,394417
+22,1,adapter,FIPS 203-512,encap,150,361667
+22,1,adapter,FIPS 203-512,decap,150,576583
+22,1,adapter,FIPS 203-512,polys,150,109125
+22,1,adapter,FIPS 203-512,samples,150,409708
+22,1,adapter,FIPS 203-768,keygen,100,744875
+22,1,adapter,FIPS 203-768,import,100,511041
+22,1,adapter,FIPS 203-768,encap,100,319875
+22,1,adapter,FIPS 203-768,decap,100,525167
+22,1,adapter,FIPS 203-768,polys,100,143375
+22,1,adapter,FIPS 203-768,samples,100,349000
+22,1,adapter,FIPS 203-1024,keygen,65,740292
+22,1,adapter,FIPS 203-1024,import,65,515375
+22,1,adapter,FIPS 203-1024,encap,65,265333
+22,1,adapter,FIPS 203-1024,decap,65,441583
+22,1,adapter,FIPS 203-1024,polys,65,153959
+22,1,adapter,FIPS 203-1024,samples,65,294708
+22,1,adapter,Eidos-512,keygen,150,1081750
+22,1,adapter,Eidos-512,import,150,696500
+22,1,adapter,Eidos-512,encap,150,505750
+22,1,adapter,Eidos-512,decap,150,914875
+22,1,adapter,Eidos-512,polys,150,117750
+22,1,adapter,Eidos-512,samples,150,597209
+22,1,adapter,Eidos-768,keygen,100,1227334
+22,1,adapter,Eidos-768,import,100,885958
+22,1,adapter,Eidos-768,encap,100,438333
+22,1,adapter,Eidos-768,decap,100,814750
+22,1,adapter,Eidos-768,polys,100,153250
+22,1,adapter,Eidos-768,samples,100,538750
+22,1,adapter,Eidos-1024,keygen,65,1233000
+22,1,adapter,Eidos-1024,import,65,936708
+22,1,adapter,Eidos-1024,encap,65,363541
+22,1,adapter,Eidos-1024,decap,65,701875
+22,1,adapter,Eidos-1024,polys,65,160833
+22,1,adapter,Eidos-1024,samples,65,447375
+23,0,registry,FIPS 203-512,keygen,150,641167
+23,0,registry,FIPS 203-512,import,150,390084
+23,0,registry,FIPS 203-512,encap,150,335334
+23,0,registry,FIPS 203-512,decap,150,541667
+23,0,registry,FIPS 203-512,polys,150,848125
+23,0,registry,FIPS 203-512,samples,150,716125
+23,0,registry,FIPS 203-768,keygen,100,748375
+23,0,registry,FIPS 203-768,import,100,506750
+23,0,registry,FIPS 203-768,encap,100,304709
+23,0,registry,FIPS 203-768,decap,100,501959
+23,0,registry,FIPS 203-768,polys,100,1160958
+23,0,registry,FIPS 203-768,samples,100,611542
+23,0,registry,FIPS 203-1024,keygen,65,703500
+23,0,registry,FIPS 203-1024,import,65,512167
+23,0,registry,FIPS 203-1024,encap,65,239166
+23,0,registry,FIPS 203-1024,decap,65,419167
+23,0,registry,FIPS 203-1024,polys,65,1268667
+23,0,registry,FIPS 203-1024,samples,65,500333
+23,0,registry,Eidos-512,keygen,150,2238125
+23,0,registry,Eidos-512,import,150,713750
+23,0,registry,Eidos-512,encap,150,1534750
+23,0,registry,Eidos-512,decap,150,2607958
+23,0,registry,Eidos-512,polys,150,478208
+23,0,registry,Eidos-512,samples,150,646125
+23,0,registry,Eidos-768,keygen,100,2317292
+23,0,registry,Eidos-768,import,100,905791
+23,0,registry,Eidos-768,encap,100,1413541
+23,0,registry,Eidos-768,decap,100,2372416
+23,0,registry,Eidos-768,polys,100,620583
+23,0,registry,Eidos-768,samples,100,541417
+23,0,registry,Eidos-1024,keygen,65,2200209
+23,0,registry,Eidos-1024,import,65,960416
+23,0,registry,Eidos-1024,encap,65,1198375
+23,0,registry,Eidos-1024,decap,65,2027250
+23,0,registry,Eidos-1024,polys,65,666667
+23,0,registry,Eidos-1024,samples,65,446417
+23,1,adapter,FIPS 203-512,keygen,150,655709
+23,1,adapter,FIPS 203-512,import,150,393375
+23,1,adapter,FIPS 203-512,encap,150,360875
+23,1,adapter,FIPS 203-512,decap,150,576042
+23,1,adapter,FIPS 203-512,polys,150,108750
+23,1,adapter,FIPS 203-512,samples,150,410292
+23,1,adapter,FIPS 203-768,keygen,100,765792
+23,1,adapter,FIPS 203-768,import,100,528416
+23,1,adapter,FIPS 203-768,encap,100,320833
+23,1,adapter,FIPS 203-768,decap,100,525000
+23,1,adapter,FIPS 203-768,polys,100,142042
+23,1,adapter,FIPS 203-768,samples,100,345666
+23,1,adapter,FIPS 203-1024,keygen,65,707042
+23,1,adapter,FIPS 203-1024,import,65,515000
+23,1,adapter,FIPS 203-1024,encap,65,251542
+23,1,adapter,FIPS 203-1024,decap,65,430417
+23,1,adapter,FIPS 203-1024,polys,65,152250
+23,1,adapter,FIPS 203-1024,samples,65,290833
+23,1,adapter,Eidos-512,keygen,150,1080584
+23,1,adapter,Eidos-512,import,150,697000
+23,1,adapter,Eidos-512,encap,150,507250
+23,1,adapter,Eidos-512,decap,150,918000
+23,1,adapter,Eidos-512,polys,150,116250
+23,1,adapter,Eidos-512,samples,150,597000
+23,1,adapter,Eidos-768,keygen,100,1239208
+23,1,adapter,Eidos-768,import,100,907458
+23,1,adapter,Eidos-768,encap,100,443042
+23,1,adapter,Eidos-768,decap,100,805042
+23,1,adapter,Eidos-768,polys,100,152500
+23,1,adapter,Eidos-768,samples,100,538333
+23,1,adapter,Eidos-1024,keygen,65,1233584
+23,1,adapter,Eidos-1024,import,65,936083
+23,1,adapter,Eidos-1024,encap,65,364042
+23,1,adapter,Eidos-1024,decap,65,702250
+23,1,adapter,Eidos-1024,polys,65,161792
+23,1,adapter,Eidos-1024,samples,65,447459
+24,0,registry,FIPS 203-512,keygen,150,648667
+24,0,registry,FIPS 203-512,import,150,393625
+24,0,registry,FIPS 203-512,encap,150,338625
+24,0,registry,FIPS 203-512,decap,150,542042
+24,0,registry,FIPS 203-512,polys,150,861750
+24,0,registry,FIPS 203-512,samples,150,730500
+24,0,registry,FIPS 203-768,keygen,100,749166
+24,0,registry,FIPS 203-768,import,100,507750
+24,0,registry,FIPS 203-768,encap,100,302125
+24,0,registry,FIPS 203-768,decap,100,502417
+24,0,registry,FIPS 203-768,polys,100,1154542
+24,0,registry,FIPS 203-768,samples,100,595458
+24,0,registry,FIPS 203-1024,keygen,65,699333
+24,0,registry,FIPS 203-1024,import,65,514417
+24,0,registry,FIPS 203-1024,encap,65,239417
+24,0,registry,FIPS 203-1024,decap,65,419792
+24,0,registry,FIPS 203-1024,polys,65,1276708
+24,0,registry,FIPS 203-1024,samples,65,499416
+24,0,registry,Eidos-512,keygen,150,2239500
+24,0,registry,Eidos-512,import,150,716708
+24,0,registry,Eidos-512,encap,150,1544667
+24,0,registry,Eidos-512,decap,150,2580583
+24,0,registry,Eidos-512,polys,150,467625
+24,0,registry,Eidos-512,samples,150,645791
+24,0,registry,Eidos-768,keygen,100,2307792
+24,0,registry,Eidos-768,import,100,904834
+24,0,registry,Eidos-768,encap,100,1430959
+24,0,registry,Eidos-768,decap,100,2377750
+24,0,registry,Eidos-768,polys,100,625625
+24,0,registry,Eidos-768,samples,100,543792
+24,0,registry,Eidos-1024,keygen,65,2200042
+24,0,registry,Eidos-1024,import,65,962459
+24,0,registry,Eidos-1024,encap,65,1203625
+24,0,registry,Eidos-1024,decap,65,2039041
+24,0,registry,Eidos-1024,polys,65,674458
+24,0,registry,Eidos-1024,samples,65,446958
+24,1,adapter,FIPS 203-512,keygen,150,654583
+24,1,adapter,FIPS 203-512,import,150,394875
+24,1,adapter,FIPS 203-512,encap,150,362750
+24,1,adapter,FIPS 203-512,decap,150,579208
+24,1,adapter,FIPS 203-512,polys,150,109834
+24,1,adapter,FIPS 203-512,samples,150,411042
+24,1,adapter,FIPS 203-768,keygen,100,746334
+24,1,adapter,FIPS 203-768,import,100,512708
+24,1,adapter,FIPS 203-768,encap,100,324084
+24,1,adapter,FIPS 203-768,decap,100,526625
+24,1,adapter,FIPS 203-768,polys,100,143292
+24,1,adapter,FIPS 203-768,samples,100,346416
+24,1,adapter,FIPS 203-1024,keygen,65,712250
+24,1,adapter,FIPS 203-1024,import,65,515250
+24,1,adapter,FIPS 203-1024,encap,65,253584
+24,1,adapter,FIPS 203-1024,decap,65,431459
+24,1,adapter,FIPS 203-1024,polys,65,150916
+24,1,adapter,FIPS 203-1024,samples,65,288334
+24,1,adapter,Eidos-512,keygen,150,1080208
+24,1,adapter,Eidos-512,import,150,697250
+24,1,adapter,Eidos-512,encap,150,507708
+24,1,adapter,Eidos-512,decap,150,910125
+24,1,adapter,Eidos-512,polys,150,116625
+24,1,adapter,Eidos-512,samples,150,601417
+24,1,adapter,Eidos-768,keygen,100,1226958
+24,1,adapter,Eidos-768,import,100,882667
+24,1,adapter,Eidos-768,encap,100,442458
+24,1,adapter,Eidos-768,decap,100,808750
+24,1,adapter,Eidos-768,polys,100,151791
+24,1,adapter,Eidos-768,samples,100,541459
+24,1,adapter,Eidos-1024,keygen,65,1231917
+24,1,adapter,Eidos-1024,import,65,945167
+24,1,adapter,Eidos-1024,encap,65,368917
+24,1,adapter,Eidos-1024,decap,65,713458
+24,1,adapter,Eidos-1024,polys,65,170417
+24,1,adapter,Eidos-1024,samples,65,503375

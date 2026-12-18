@@ -1,0 +1,6 @@
+[package]
+name = "fips-perf"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+ml-kem = { path = "kems/ml-kem", features = ["alloc","hazmat","zeroize"], default-features = false }

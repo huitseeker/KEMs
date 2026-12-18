@@ -1,0 +1,6 @@
+[package]
+name = "miden-perf"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+miden-crypto = { path = "vm/crates/crypto", features = ["ml-kem-components"] }

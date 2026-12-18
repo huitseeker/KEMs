@@ -1,0 +1,92 @@
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -158,7 +158,7 @@
+ k256            = { version = "0.14", default-features = false }
+ log             = { version = "0.4", default-features = false }
+ ml-dsa          = { version = "0.1.3", default-features = false }
+-ml-kem          = { git = "https://github.com/0xMiden/KEMs", rev = "c7fbd6068dac1f81b92a94d2861a86b23a1e9af0", default-features = false }
++ml-kem          = { path = "../../proposed/kems/ml-kem", default-features = false }
+ num             = { version = "0.4", default-features = false }
+ num-complex     = { version = "0.4", default-features = false, features = ["libm"] }
+ once_cell       = { version = "1.21", default-features = false }
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -3773,7 +3773,6 @@
+ [[package]]
+ name = "ml-kem"
+ version = "0.3.8"
+-source = "git+https://github.com/0xMiden/KEMs?rev=c7fbd6068dac1f81b92a94d2861a86b23a1e9af0#c7fbd6068dac1f81b92a94d2861a86b23a1e9af0"
+ dependencies = [
+  "cpufeatures 0.3.2",
+  "hybrid-array",
+@@ -3802,7 +3801,6 @@
+ [[package]]
+ name = "module-lattice"
+ version = "0.2.7"
+-source = "git+https://github.com/0xMiden/KEMs?rev=c7fbd6068dac1f81b92a94d2861a86b23a1e9af0#c7fbd6068dac1f81b92a94d2861a86b23a1e9af0"
+ dependencies = [
+  "ctutils",
+  "hybrid-array",
+--- a/crates/crypto/Cargo.toml
++++ b/crates/crypto/Cargo.toml
+@@ -106,7 +106,7 @@
+ executable        = ["concurrent", "dep:clap"]
+ fuzzing           = []
+ internal          = ["concurrent"]
+-ml-kem-components = ["ml-kem/encapsulation-components"]
++ml-kem-components = ["ml-kem/hazmat"]
+ persistent-forest = ["rocksdb"]
+ rocksdb           = ["concurrent", "dep:rocksdb"]
+ serde             = ["dep:serde", "serde?/alloc"]
+--- a/crates/crypto/src/kem/ml_kem/mod.rs
++++ b/crates/crypto/src/kem/ml_kem/mod.rs
+@@ -26,7 +26,7 @@
+ use alloc::vec::Vec;
+ use core::fmt;
+
+-#[cfg(any(test, feature = "testing"))]
++#[cfg(any(test, feature = "testing", feature = "ml-kem-components"))]
+ use ml_kem::B32;
+ use ml_kem::{Decapsulate, KeyExport};
+ #[cfg(any(test, feature = "testing", feature = "ml-kem-components"))]
+@@ -158,7 +158,7 @@
+     ///
+     /// Keep both outputs secret. With the public key and ciphertext, the PRF seed `r`
+     /// suffices to recover `m` and derive `K`.
+-    #[cfg(any(test, feature = "testing"))]
++    #[cfg(any(test, feature = "testing", feature = "ml-kem-components"))]
+     pub fn g(
+         self,
+         message: &[u8; MESSAGE_LEN],
+@@ -174,7 +174,7 @@
+
+     /// Fills `output` with the PRF stream for `seed || nonce`. For FIPS 203 sampling, pass a
+     /// buffer of `64 * eta` bytes.
+-    #[cfg(any(test, feature = "testing"))]
++    #[cfg(any(test, feature = "testing", feature = "ml-kem-components"))]
+     pub fn prf(self, seed: &[u8; 32], nonce: u8, output: &mut [u8]) {
+         let seed = Zeroizing::new(B32::from(*seed));
+         match self {
+@@ -365,10 +365,19 @@
+     pub fn for_each_encryption_sample(
+         &self,
+         message: &[u8; MESSAGE_LEN],
+-        visit: impl FnMut(&[u8], &[u16; 256]),
++        mut visit: impl FnMut(&[u8], &[u16; 256]),
+     ) {
+-        with_inner!(InnerEncapsulationKey, &self.inner, key =>
+-            key.for_each_encryption_sample(message.into(), visit))
++        let set = self.parameter_set();
++        let suite = self.suite();
++        let (_, coins) = suite.g(message, &suite.h(&self.to_bytes()));
++        let mut bytes = Zeroizing::new([0; 192]);
++        for nonce in 0..=2 * set.k() {
++            let eta = if nonce < set.k() { set.eta1() } else { set.eta2() };
++            let stream = &mut bytes[..64 * eta];
++            suite.prf(coins.as_bytes(), nonce as u8, stream);
++            let poly = Zeroizing::new(ml_kem::sample_poly_cbd(stream).expect("eta is 2 or 3"));
++            visit(stream, &poly);
++        }
+     }
+
+     /// Returns the encoding of the key, as [`EncapsulationKey::from_bytes`] reads it.
