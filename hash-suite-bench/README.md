@@ -1,8 +1,39 @@
 # ML-KEM hash suite benchmarks
 
+## Fips202 after targeted inlining
+
+On an Apple M4 Max, the [updated proposal](https://github.com/huitseeker/KEMs/commit/3526d10162118a9fe7694c12c92fa4e5a74e6ada) came within 1% of [RustCrypto master](https://github.com/RustCrypto/KEMs/commit/959bbccf0df2f8addf234307dbbc2c6d5a3594b8) on all 15 measurements with default features. With `hazmat` enabled, encapsulation still took 3.4–3.8% longer.
+
+Each cell shows the median paired change in elapsed time against master with matching features. Positive values mean slower. All builds use the standard parameter sets and `alloc`, the crate's only default feature.
+
+| Operation | Default | + hazmat | + hazmat + zeroize |
+|---|---:|---:|---:|
+| 512 encapsulation | −0.31% | +3.67% | +2.50% |
+| 512 decapsulation | +0.38% | +3.18% | +1.37% |
+| 768 encapsulation | −0.11% | +3.83% | +0.66% |
+| 768 decapsulation | −0.05% | +2.94% | +0.36% |
+| 1024 encapsulation | +0.85% | +3.44% | −1.12% |
+| 1024 decapsulation | +0.41% | +3.11% | −0.89% |
+
+The update adds `#[inline(always)]` to `Fips202::g`, `j` and `prf`. In the same default-feature run, the original proposal took 3.0–7.0% longer to encapsulate than the update. The [selector probe](dispatch.rs) still compiled to `mov w0, #1` and `ret` with `hazmat`. The probe rules out a runtime type comparison in that example. The cause of the remaining slowdown is open.
+
+The downstream executable's Mach-O `__text` section changed from 331,816 to 324,136 bytes with defaults, from 331,624 to 325,736 with `hazmat`, and from 306,984 to 312,296 with both optional features. Each pair compares master with the update.
+
+The [summary](profiles/summary.txt) reports median µs per operation for master, the update and the original proposal. The two percentage columns compare the update to master and the original to the update, respectively. See the raw batches for [default](profiles/default/fips.csv), [hazmat](profiles/hazmat/fips.csv) and [hazmat with zeroize](profiles/zeroize/fips.csv). Each feature set used 24 interleaved rounds with each of the six orders repeated four times. The builds used the same source path within each feature set and fresh targets. The toolchain and driver are described [below](#reproduce).
+
+To reproduce from the benchmark directory, fetch the proposal into your local clone and run [profiles.py](profiles.py). The summary command only needs the checked-in CSV files.
+
+```sh
+python3 -B profiles.py profiles --summarize
+git fetch https://github.com/huitseeker/KEMs.git ml-kem-hash-suite
+python3 -B profiles.py /tmp/kem-profiles
+```
+
+## Earlier experiments before targeted inlining
+
 On an Apple M4 Max, the [proposal](https://github.com/huitseeker/KEMs/commit/3162dad5d353eb112f252b5a6a5b91ac0540531d) took **2.1–3.2% longer to encapsulate** and **3.0–3.3% longer to decapsulate** than [RustCrypto master](https://github.com/RustCrypto/KEMs/commit/959bbccf0df2f8addf234307dbbc2c6d5a3594b8) across the three standard parameter sets. Neither set of inline hints consistently recovered that difference.
 
-## Standard ML-KEM
+### Standard ML-KEM
 
 Each cell shows the median paired change in elapsed time for a release-mode consumer. Positive values mean slower. The first column compares the proposal to master. The last two columns compare separate experiments to the proposal.
 
@@ -22,7 +53,7 @@ The `inline` build adds `#[inline]` to the five `Fips202` methods. The `samplers
 
 The parallel implementation constructs SHAKE states directly. The type check selects it only for the built-in suite. In the [isolated selector](dispatch.rs), the compiler reduced the check for ML-KEM-768 to `mov w0, #1` and `ret`. The optimized consumer IR also showed no remaining type comparison in the sampler bodies. These observations do not establish the cause of the timing difference.
 
-## Miden integration
+### Miden integration
 
 The [registry experiment](https://github.com/0xMiden/miden-vm/commit/d8bd657cc71dd988594d39283559933cd5e691d5) implements Eidos lattice operations locally. The [adapter](adapter.patch) uses [its parent VM revision](https://github.com/0xMiden/miden-vm/commit/1128fce43323350187ffda321718d08d94a9b78c) with the proposal and converts PRF bytes supplied by the caller. This comparison includes changes to the wrapper and arithmetic. It cannot isolate dispatch overhead.
 
